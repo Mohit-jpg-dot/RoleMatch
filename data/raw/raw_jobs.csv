@@ -1,0 +1,1921 @@
+job_id,job_title,company,category,location,job_type,experience_level,min_experience_years,required_skills,preferred_skills,salary_min,salary_max,currency,job_description,posted_date
+JOB_0001,Product Manager - Technical,Google,Product & Design,"Toronto, Canada",Hybrid,Entry-level,0,"Roadmapping, Jira, SQL, Figma, A/B Testing, Prototyping","Product Strategy, UI Design",66000,83000,USD,"Role Overview:
+Analyze user engagement metrics, conduct A/B tests, and drive data-informed product enhancements to maximize customer satisfaction and business growth.
+
+Key Responsibilities:
+- Build robust solutions using Roadmapping, Jira, SQL.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 0+ years of hands-on experience in Product & Design.
+- Proficiency in Roadmapping, Jira, SQL, Figma, A/B Testing, Prototyping.
+- Bonus experience in Product Strategy, UI Design.",2026-07-10
+JOB_0002,Information Security Specialist,Zomato,Cybersecurity,"Berlin, Germany",Full-time,Entry-level,2,"Incident Response, Docker, Wireshark, Cloud Security, Python","Linux, Splunk",70000,101000,USD,"Role Overview:
+Conduct application security reviews, threat modeling, and ethical hacking/penetration testing to identify security flaws before releases go to production.
+
+Key Responsibilities:
+- Build robust solutions using Incident Response, Docker, Wireshark.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Cybersecurity.
+- Proficiency in Incident Response, Docker, Wireshark, Cloud Security, Python.
+- Bonus experience in Linux, Splunk.",2026-07-15
+JOB_0003,MLOps Engineer,Meta,AI & Machine Learning,"San Francisco, CA",Hybrid,Mid-level,2,"C++, Scikit-Learn, FastAPI, TensorFlow, Mathematics, Hugging Face","SQL, Docker, REST APIs",123000,155000,USD,"Role Overview:
+Lead the exploration, development, and fine-tuning of deep learning models and large language models (LLMs). Benchmark model accuracy, build data preparation pipelines, and deploy inference microservices.
+
+Key Responsibilities:
+- Build robust solutions using C++, Scikit-Learn, FastAPI.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in AI & Machine Learning.
+- Proficiency in C++, Scikit-Learn, FastAPI, TensorFlow, Mathematics, Hugging Face.
+- Bonus experience in SQL, Docker, REST APIs.",2026-07-14
+JOB_0004,Software Development Engineer in Test (SDET),NextGen AI Labs,Quality Assurance,"Hyderabad, India",Full-time,Mid-level,4,"CI/CD, Python, Git, Java","PyTest, SQL, Cypress",103000,128000,USD,"Role Overview:
+Develop comprehensive test strategies, test plans, and automation frameworks to ensure maximum test coverage across web and mobile platforms.
+
+Key Responsibilities:
+- Build robust solutions using CI/CD, Python, Git.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 4+ years of hands-on experience in Quality Assurance.
+- Proficiency in CI/CD, Python, Git, Java.
+- Bonus experience in PyTest, SQL, Cypress.",2026-07-24
+JOB_0005,iOS Developer (Swift),Salesforce,Software Engineering,Remote - US,Remote,Senior-level,5,"PostgreSQL, Redis, Spring Boot, TypeScript","FastAPI, HTML5",178000,228000,USD,"Role Overview:
+Create elegant, intuitive, and accessible frontend interfaces using modern UI frameworks. Integrate with backend APIs and optimize web vital performance metrics.
+
+Key Responsibilities:
+- Build robust solutions using PostgreSQL, Redis, Spring Boot.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in Software Engineering.
+- Proficiency in PostgreSQL, Redis, Spring Boot, TypeScript.
+- Bonus experience in FastAPI, HTML5.",2026-08-09
+JOB_0006,Data Warehouse Architect,Shopify,Data Engineering,"Pune, India",Hybrid,Entry-level,2,"BigQuery, Data Modeling, Docker, Databricks, Kafka, dbt","Airflow, Apache Spark, Scala, PostgreSQL",71000,86000,USD,"Role Overview:
+Design, construct, and monitor automated ETL/ELT pipelines processing terabytes of data daily. Maintain data warehouse schemas and guarantee high data quality for analytics.
+
+Key Responsibilities:
+- Build robust solutions using BigQuery, Data Modeling, Docker.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Data Engineering.
+- Proficiency in BigQuery, Data Modeling, Docker, Databricks, Kafka, dbt.
+- Bonus experience in Airflow, Apache Spark, Scala, PostgreSQL.",2026-07-18
+JOB_0007,Associate Product Manager,InMobi,Product & Design,"Berlin, Germany",Full-time,Mid-level,5,"Data Analytics, SQL, Scrum, Design Systems, Product Strategy","Figma, Jira, UI Design, Prototyping",115000,141000,USD,"Role Overview:
+Create intuitive wireframes, interactive prototypes, and design systems in Figma. Lead user testing sessions and translate user feedback into delightful UI/UX experiences.
+
+Key Responsibilities:
+- Build robust solutions using Data Analytics, SQL, Scrum.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in Product & Design.
+- Proficiency in Data Analytics, SQL, Scrum, Design Systems, Product Strategy.
+- Bonus experience in Figma, Jira, UI Design, Prototyping.",2026-07-19
+JOB_0008,Data Engineer,FinTech Innovations,Data Engineering,"Toronto, Canada",Hybrid,Lead / Principal,14,"Airflow, Databricks, Data Modeling, Hadoop","BigQuery, Git, Scala, Apache Spark",239000,296000,USD,"Role Overview:
+Transform raw business data into clean, curated dimensional data models using dbt, Airflow, and cloud data warehouses like Snowflake and BigQuery.
+
+Key Responsibilities:
+- Build robust solutions using Airflow, Databricks, Data Modeling.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 14+ years of hands-on experience in Data Engineering.
+- Proficiency in Airflow, Databricks, Data Modeling, Hadoop.
+- Bonus experience in BigQuery, Git, Scala, Apache Spark.",2026-09-05
+JOB_0009,Computer Vision Specialist,Coinbase,AI & Machine Learning,"Bangalore, India",Hybrid,Lead / Principal,14,"PyTorch, Kubernetes, BERT, TensorFlow, REST APIs","Spark, Vector Databases",285000,380000,USD,"Role Overview:
+Design, build, and deploy production-grade machine learning models. Collaborate with data engineering and product teams to integrate AI models into high-scale services. Optimize model latency and maintain ML pipelines using MLOps best practices.
+
+Key Responsibilities:
+- Build robust solutions using PyTorch, Kubernetes, BERT.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 14+ years of hands-on experience in AI & Machine Learning.
+- Proficiency in PyTorch, Kubernetes, BERT, TensorFlow, REST APIs.
+- Bonus experience in Spark, Vector Databases.",2026-07-17
+JOB_0010,Senior Product Designer,FinTech Innovations,Product & Design,"Austin, TX",Remote,Mid-level,5,"UI Design, Jira, Design Systems, Agile","Scrum, Prototyping, Wireframing, Data Analytics",119000,156000,USD,"Role Overview:
+Define product roadmaps, prioritize feature backlogs, and work closely with engineering, design, and business stakeholders to bring innovative digital products to market.
+
+Key Responsibilities:
+- Build robust solutions using UI Design, Jira, Design Systems.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in Product & Design.
+- Proficiency in UI Design, Jira, Design Systems, Agile.
+- Bonus experience in Scrum, Prototyping, Wireframing, Data Analytics.",2026-07-23
+JOB_0011,Computer Vision Specialist,Google,AI & Machine Learning,"London, UK",Remote,Mid-level,2,"REST APIs, PyTorch, Kubernetes, TensorFlow","NLP, LangChain, Mathematics, Git",127000,174000,USD,"Role Overview:
+Design, build, and deploy production-grade machine learning models. Collaborate with data engineering and product teams to integrate AI models into high-scale services. Optimize model latency and maintain ML pipelines using MLOps best practices.
+
+Key Responsibilities:
+- Build robust solutions using REST APIs, PyTorch, Kubernetes.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in AI & Machine Learning.
+- Proficiency in REST APIs, PyTorch, Kubernetes, TensorFlow.
+- Bonus experience in NLP, LangChain, Mathematics, Git.",2026-08-12
+JOB_0012,iOS Developer (Swift),Airbnb,Software Engineering,"Seattle, WA",Full-time,Entry-level,0,"MongoDB, Docker, CI/CD, GraphQL, JavaScript, React","Tailwind CSS, Redis, PostgreSQL",77000,95000,USD,"Role Overview:
+Architect, develop, and maintain scalable web applications and microservices. Write clean, test-driven code and collaborate across agile sprints to deliver responsive, user-centric features.
+
+Key Responsibilities:
+- Build robust solutions using MongoDB, Docker, CI/CD.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 0+ years of hands-on experience in Software Engineering.
+- Proficiency in MongoDB, Docker, CI/CD, GraphQL, JavaScript, React.
+- Bonus experience in Tailwind CSS, Redis, PostgreSQL.",2026-07-21
+JOB_0013,Cloud Security Engineer,Apple,Cybersecurity,"New York, NY",Remote,Mid-level,3,"Incident Response, Identity & Access Management (IAM), OWASP, Penetration Testing","Network Security, Docker, Firewalls",127000,182000,USD,"Role Overview:
+Monitor security event logs, detect intrusions, and conduct swift incident response protocols. Perform vulnerability scans and security posture assessments across enterprise infrastructure.
+
+Key Responsibilities:
+- Build robust solutions using Incident Response, Identity & Access Management (IAM), OWASP.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 3+ years of hands-on experience in Cybersecurity.
+- Proficiency in Incident Response, Identity & Access Management (IAM), OWASP, Penetration Testing.
+- Bonus experience in Network Security, Docker, Firewalls.",2026-07-19
+JOB_0014,Analytics Engineer,Coinbase,Data Engineering,Remote - Global,Full-time,Lead / Principal,9,"ETL Pipelines, BigQuery, Docker, Scala, Data Modeling","PostgreSQL, Snowflake",240000,345000,USD,"Role Overview:
+Transform raw business data into clean, curated dimensional data models using dbt, Airflow, and cloud data warehouses like Snowflake and BigQuery.
+
+Key Responsibilities:
+- Build robust solutions using ETL Pipelines, BigQuery, Docker.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 9+ years of hands-on experience in Data Engineering.
+- Proficiency in ETL Pipelines, BigQuery, Docker, Scala, Data Modeling.
+- Bonus experience in PostgreSQL, Snowflake.",2026-08-20
+JOB_0015,Senior Product Designer,Apple,Product & Design,Remote - Global,Hybrid,Entry-level,0,"SQL, Product Strategy, Jira, Wireframing, Design Systems, Roadmapping","Data Analytics, User Research, A/B Testing, Scrum",66000,82000,USD,"Role Overview:
+Analyze user engagement metrics, conduct A/B tests, and drive data-informed product enhancements to maximize customer satisfaction and business growth.
+
+Key Responsibilities:
+- Build robust solutions using SQL, Product Strategy, Jira.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 0+ years of hands-on experience in Product & Design.
+- Proficiency in SQL, Product Strategy, Jira, Wireframing, Design Systems, Roadmapping.
+- Bonus experience in Data Analytics, User Research, A/B Testing, Scrum.",2026-07-13
+JOB_0016,Associate Product Manager,Salesforce,Product & Design,"Hyderabad, India",Remote,Mid-level,2,"Prototyping, Roadmapping, A/B Testing, UI Design, SQL, Wireframing","Scrum, Agile",115000,147000,USD,"Role Overview:
+Create intuitive wireframes, interactive prototypes, and design systems in Figma. Lead user testing sessions and translate user feedback into delightful UI/UX experiences.
+
+Key Responsibilities:
+- Build robust solutions using Prototyping, Roadmapping, A/B Testing.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Product & Design.
+- Proficiency in Prototyping, Roadmapping, A/B Testing, UI Design, SQL, Wireframing.
+- Bonus experience in Scrum, Agile.",2026-08-03
+JOB_0017,Java Software Engineer,Shopify,Software Engineering,"San Francisco, CA",Hybrid,Entry-level,2,"TypeScript, Git, FastAPI, Microservices, Spring Boot, Node.js","MongoDB, Kafka",77000,100000,USD,"Role Overview:
+Architect, develop, and maintain scalable web applications and microservices. Write clean, test-driven code and collaborate across agile sprints to deliver responsive, user-centric features.
+
+Key Responsibilities:
+- Build robust solutions using TypeScript, Git, FastAPI.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Software Engineering.
+- Proficiency in TypeScript, Git, FastAPI, Microservices, Spring Boot, Node.js.
+- Bonus experience in MongoDB, Kafka.",2026-08-06
+JOB_0018,Senior QA Specialist,Intel,Quality Assurance,"Berlin, Germany",Remote,Senior-level,7,"Java, PyTest, Cypress, SQL, CI/CD, Test Automation","Playwright, Docker",141000,177000,USD,"Role Overview:
+Conduct performance, load, and stress testing using JMeter to identify bottlenecks in microservices. Partner with developers to resolve defects early in the SDLC.
+
+Key Responsibilities:
+- Build robust solutions using Java, PyTest, Cypress.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 7+ years of hands-on experience in Quality Assurance.
+- Proficiency in Java, PyTest, Cypress, SQL, CI/CD, Test Automation.
+- Bonus experience in Playwright, Docker.",2026-07-22
+JOB_0019,Product Lead,NextGen AI Labs,Product & Design,Remote - US,Full-time,Mid-level,2,"Prototyping, Design Systems, Scrum, Product Strategy","Jira, Wireframing, User Research, UI Design",106000,139000,USD,"Role Overview:
+Analyze user engagement metrics, conduct A/B tests, and drive data-informed product enhancements to maximize customer satisfaction and business growth.
+
+Key Responsibilities:
+- Build robust solutions using Prototyping, Design Systems, Scrum.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Product & Design.
+- Proficiency in Prototyping, Design Systems, Scrum, Product Strategy.
+- Bonus experience in Jira, Wireframing, User Research, UI Design.",2026-08-05
+JOB_0020,Cybersecurity Analyst,Meta,Cybersecurity,"Hyderabad, India",Remote,Mid-level,4,"Wireshark, Python, Docker, Network Security, Splunk, Linux","Cloud Security, Vulnerability Assessment, Penetration Testing, Cryptography",114000,140000,USD,"Role Overview:
+Design and enforce Zero Trust cloud security policies, Identity and Access Management (IAM), and compliance frameworks (SOC2, ISO 27001).
+
+Key Responsibilities:
+- Build robust solutions using Wireshark, Python, Docker.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 4+ years of hands-on experience in Cybersecurity.
+- Proficiency in Wireshark, Python, Docker, Network Security, Splunk, Linux.
+- Bonus experience in Cloud Security, Vulnerability Assessment, Penetration Testing, Cryptography.",2026-09-03
+JOB_0021,Performance Test Engineer,Intel,Quality Assurance,"Toronto, Canada",Remote,Lead / Principal,9,"SQL, Selenium, Playwright, CI/CD","JavaScript, Postman",212000,300000,USD,"Role Overview:
+Design, implement, and maintain automated end-to-end and API testing suites. Integrate test automation into CI/CD pipelines to guarantee bug-free releases.
+
+Key Responsibilities:
+- Build robust solutions using SQL, Selenium, Playwright.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 9+ years of hands-on experience in Quality Assurance.
+- Proficiency in SQL, Selenium, Playwright, CI/CD.
+- Bonus experience in JavaScript, Postman.",2026-07-26
+JOB_0022,Backend Software Engineer,Salesforce,Software Engineering,"Bangalore, India",Full-time,Entry-level,1,"Java, Kafka, Python, Next.js, FastAPI","Redis, PostgreSQL, Spring Boot",77000,111000,USD,"Role Overview:
+Build robust backend systems and RESTful/GraphQL APIs handling high concurrency. Ensure low latency, database query optimization, and secure user authentication workflows.
+
+Key Responsibilities:
+- Build robust solutions using Java, Kafka, Python.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 1+ years of hands-on experience in Software Engineering.
+- Proficiency in Java, Kafka, Python, Next.js, FastAPI.
+- Bonus experience in Redis, PostgreSQL, Spring Boot.",2026-07-31
+JOB_0023,User Researcher,Salesforce,Product & Design,"Berlin, Germany",Hybrid,Lead / Principal,8,"A/B Testing, Scrum, Product Strategy, Figma, Usability Testing","Prototyping, Wireframing",233000,298000,USD,"Role Overview:
+Analyze user engagement metrics, conduct A/B tests, and drive data-informed product enhancements to maximize customer satisfaction and business growth.
+
+Key Responsibilities:
+- Build robust solutions using A/B Testing, Scrum, Product Strategy.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 8+ years of hands-on experience in Product & Design.
+- Proficiency in A/B Testing, Scrum, Product Strategy, Figma, Usability Testing.
+- Bonus experience in Prototyping, Wireframing.",2026-08-10
+JOB_0024,MLOps Engineer,CloudScale Technologies,AI & Machine Learning,"London, UK",Remote,Mid-level,5,"C++, Deep Learning, NLP, Docker","SQL, OpenCV, TensorFlow, LangChain",135000,184000,USD,"Role Overview:
+Design, build, and deploy production-grade machine learning models. Collaborate with data engineering and product teams to integrate AI models into high-scale services. Optimize model latency and maintain ML pipelines using MLOps best practices.
+
+Key Responsibilities:
+- Build robust solutions using C++, Deep Learning, NLP.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in AI & Machine Learning.
+- Proficiency in C++, Deep Learning, NLP, Docker.
+- Bonus experience in SQL, OpenCV, TensorFlow, LangChain.",2026-08-24
+JOB_0025,Kubernetes Specialist,Databricks,Cloud & DevOps,"Berlin, Germany",Full-time,Mid-level,4,"Linux, Python, Grafana, GCP, Jenkins, Git","GitHub Actions, Docker",121000,152000,USD,"Role Overview:
+Partner with engineering teams to improve release velocity, enforce container security, and implement modern GitOps deployment workflows.
+
+Key Responsibilities:
+- Build robust solutions using Linux, Python, Grafana.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 4+ years of hands-on experience in Cloud & DevOps.
+- Proficiency in Linux, Python, Grafana, GCP, Jenkins, Git.
+- Bonus experience in GitHub Actions, Docker.",2026-08-16
+JOB_0026,UI/UX Designer,Shopify,Product & Design,"Seattle, WA",Full-time,Senior-level,8,"Roadmapping, Figma, Scrum, SQL, Usability Testing, A/B Testing","Wireframing, Design Systems",169000,235000,USD,"Role Overview:
+Analyze user engagement metrics, conduct A/B tests, and drive data-informed product enhancements to maximize customer satisfaction and business growth.
+
+Key Responsibilities:
+- Build robust solutions using Roadmapping, Figma, Scrum.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 8+ years of hands-on experience in Product & Design.
+- Proficiency in Roadmapping, Figma, Scrum, SQL, Usability Testing, A/B Testing.
+- Bonus experience in Wireframing, Design Systems.",2026-07-28
+JOB_0027,Python Developer,Apple,Software Engineering,"Bangalore, India",Hybrid,Entry-level,1,"GraphQL, Docker, Tailwind CSS, HTML5, FastAPI, Redis","REST APIs, CSS3",70000,95000,USD,"Role Overview:
+Architect, develop, and maintain scalable web applications and microservices. Write clean, test-driven code and collaborate across agile sprints to deliver responsive, user-centric features.
+
+Key Responsibilities:
+- Build robust solutions using GraphQL, Docker, Tailwind CSS.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 1+ years of hands-on experience in Software Engineering.
+- Proficiency in GraphQL, Docker, Tailwind CSS, HTML5, FastAPI, Redis.
+- Bonus experience in REST APIs, CSS3.",2026-09-04
+JOB_0028,QA Automation Engineer,Swiggy,Quality Assurance,"New York, NY",Remote,Entry-level,2,"Cypress, Test Automation, Python, PyTest, REST APIs, Playwright","CI/CD, Docker, JavaScript",68000,97000,USD,"Role Overview:
+Develop comprehensive test strategies, test plans, and automation frameworks to ensure maximum test coverage across web and mobile platforms.
+
+Key Responsibilities:
+- Build robust solutions using Cypress, Test Automation, Python.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Quality Assurance.
+- Proficiency in Cypress, Test Automation, Python, PyTest, REST APIs, Playwright.
+- Bonus experience in CI/CD, Docker, JavaScript.",2026-08-30
+JOB_0029,User Researcher,Spotify,Product & Design,"Austin, TX",Full-time,Senior-level,8,"UI Design, Agile, Roadmapping, Scrum, SQL","Data Analytics, Design Systems, Jira",160000,221000,USD,"Role Overview:
+Define product roadmaps, prioritize feature backlogs, and work closely with engineering, design, and business stakeholders to bring innovative digital products to market.
+
+Key Responsibilities:
+- Build robust solutions using UI Design, Agile, Roadmapping.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 8+ years of hands-on experience in Product & Design.
+- Proficiency in UI Design, Agile, Roadmapping, Scrum, SQL.
+- Bonus experience in Data Analytics, Design Systems, Jira.",2026-07-26
+JOB_0030,Cloud Infrastructure Architect,CloudScale Technologies,Cloud & DevOps,"Austin, TX",Full-time,Entry-level,0,"Azure, Linux, Terraform, Python, Networking","GCP, GitHub Actions, CI/CD, Helm",73000,103000,USD,"Role Overview:
+Ensure high availability, uptime, and incident response for globally distributed cloud platforms. Monitor system telemetry with Prometheus/Grafana and optimize cloud cost governance.
+
+Key Responsibilities:
+- Build robust solutions using Azure, Linux, Terraform.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 0+ years of hands-on experience in Cloud & DevOps.
+- Proficiency in Azure, Linux, Terraform, Python, Networking.
+- Bonus experience in GCP, GitHub Actions, CI/CD, Helm.",2026-09-04
+JOB_0031,QA Automation Engineer,NextGen AI Labs,Quality Assurance,"London, UK",Full-time,Mid-level,4,"SQL, Test Automation, CI/CD, PyTest, Docker","JMeter, Python, REST APIs",97000,127000,USD,"Role Overview:
+Design, implement, and maintain automated end-to-end and API testing suites. Integrate test automation into CI/CD pipelines to guarantee bug-free releases.
+
+Key Responsibilities:
+- Build robust solutions using SQL, Test Automation, CI/CD.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 4+ years of hands-on experience in Quality Assurance.
+- Proficiency in SQL, Test Automation, CI/CD, PyTest, Docker.
+- Bonus experience in JMeter, Python, REST APIs.",2026-08-02
+JOB_0032,Cloud Security & Systems Engineer,Flipkart,Cloud & DevOps,"New York, NY",Remote,Senior-level,6,"Docker, Grafana, Git, Terraform, Python, Networking","Shell Scripting, CI/CD, Bash, ArgoCD",173000,222000,USD,"Role Overview:
+Ensure high availability, uptime, and incident response for globally distributed cloud platforms. Monitor system telemetry with Prometheus/Grafana and optimize cloud cost governance.
+
+Key Responsibilities:
+- Build robust solutions using Docker, Grafana, Git.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 6+ years of hands-on experience in Cloud & DevOps.
+- Proficiency in Docker, Grafana, Git, Terraform, Python, Networking.
+- Bonus experience in Shell Scripting, CI/CD, Bash, ArgoCD.",2026-07-29
+JOB_0033,Platform Engineer,Stripe,Cloud & DevOps,"New York, NY",Hybrid,Senior-level,8,"ArgoCD, Kubernetes, Prometheus, CI/CD","Terraform, Grafana, Ansible, Docker",186000,267000,USD,"Role Overview:
+Automate cloud infrastructure provisioning using Infrastructure as Code (Terraform) and manage production Kubernetes clusters. Implement robust CI/CD pipelines to streamline deployments.
+
+Key Responsibilities:
+- Build robust solutions using ArgoCD, Kubernetes, Prometheus.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 8+ years of hands-on experience in Cloud & DevOps.
+- Proficiency in ArgoCD, Kubernetes, Prometheus, CI/CD.
+- Bonus experience in Terraform, Grafana, Ansible, Docker.",2026-08-31
+JOB_0034,Lead AI Researcher,Airbnb,AI & Machine Learning,"Pune, India",Full-time,Senior-level,6,"MLflow, SQL, NumPy, Vector Databases, REST APIs","Scikit-Learn, Deep Learning, Hugging Face, BERT",193000,276000,USD,"Role Overview:
+Develop predictive models and natural language processing solutions to power intelligent enterprise products. Extract insights from complex multimodal datasets and conduct statistical hypothesis testing.
+
+Key Responsibilities:
+- Build robust solutions using MLflow, SQL, NumPy.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 6+ years of hands-on experience in AI & Machine Learning.
+- Proficiency in MLflow, SQL, NumPy, Vector Databases, REST APIs.
+- Bonus experience in Scikit-Learn, Deep Learning, Hugging Face, BERT.",2026-08-21
+JOB_0035,Analytics Engineer,FinTech Innovations,Data Engineering,"Toronto, Canada",Remote,Entry-level,2,"Airflow, Databricks, Data Modeling, Hadoop, Git, SQL","ETL Pipelines, Python",74000,97000,USD,"Role Overview:
+Build event-driven streaming pipelines using Kafka and Spark. Scale data platform infrastructure to empower data scientists and business intelligence teams.
+
+Key Responsibilities:
+- Build robust solutions using Airflow, Databricks, Data Modeling.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Data Engineering.
+- Proficiency in Airflow, Databricks, Data Modeling, Hadoop, Git, SQL.
+- Bonus experience in ETL Pipelines, Python.",2026-07-13
+JOB_0036,Application Security Engineer,Snowflake,Cybersecurity,"Bangalore, India",Full-time,Senior-level,5,"Firewalls, Identity & Access Management (IAM), Cryptography, Cloud Security, Wireshark","Python, Docker, Splunk",173000,247000,USD,"Role Overview:
+Conduct application security reviews, threat modeling, and ethical hacking/penetration testing to identify security flaws before releases go to production.
+
+Key Responsibilities:
+- Build robust solutions using Firewalls, Identity & Access Management (IAM), Cryptography.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in Cybersecurity.
+- Proficiency in Firewalls, Identity & Access Management (IAM), Cryptography, Cloud Security, Wireshark.
+- Bonus experience in Python, Docker, Splunk.",2026-08-07
+JOB_0037,Data Warehouse Architect,Cisco,Data Engineering,Remote - US,Hybrid,Senior-level,5,"PostgreSQL, Docker, Databricks, Git, Hadoop","Kafka, dbt, Python",175000,224000,USD,"Role Overview:
+Build event-driven streaming pipelines using Kafka and Spark. Scale data platform infrastructure to empower data scientists and business intelligence teams.
+
+Key Responsibilities:
+- Build robust solutions using PostgreSQL, Docker, Databricks.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in Data Engineering.
+- Proficiency in PostgreSQL, Docker, Databricks, Git, Hadoop.
+- Bonus experience in Kafka, dbt, Python.",2026-07-22
+JOB_0038,Cloud Infrastructure Architect,Snowflake,Cloud & DevOps,Remote - US,Hybrid,Mid-level,3,"Python, Shell Scripting, ArgoCD, CI/CD","Helm, Ansible",129000,169000,USD,"Role Overview:
+Automate cloud infrastructure provisioning using Infrastructure as Code (Terraform) and manage production Kubernetes clusters. Implement robust CI/CD pipelines to streamline deployments.
+
+Key Responsibilities:
+- Build robust solutions using Python, Shell Scripting, ArgoCD.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 3+ years of hands-on experience in Cloud & DevOps.
+- Proficiency in Python, Shell Scripting, ArgoCD, CI/CD.
+- Bonus experience in Helm, Ansible.",2026-07-14
+JOB_0039,Senior Site Reliability Engineer (SRE),Salesforce,Cloud & DevOps,"Toronto, Canada",Remote,Mid-level,4,"Networking, Prometheus, Python, Ansible, Helm","Shell Scripting, CI/CD, Azure, Grafana",120000,148000,USD,"Role Overview:
+Automate cloud infrastructure provisioning using Infrastructure as Code (Terraform) and manage production Kubernetes clusters. Implement robust CI/CD pipelines to streamline deployments.
+
+Key Responsibilities:
+- Build robust solutions using Networking, Prometheus, Python.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 4+ years of hands-on experience in Cloud & DevOps.
+- Proficiency in Networking, Prometheus, Python, Ansible, Helm.
+- Bonus experience in Shell Scripting, CI/CD, Azure, Grafana.",2026-07-29
+JOB_0040,Deep Learning Engineer,FinTech Innovations,AI & Machine Learning,"Toronto, Canada",Remote,Entry-level,2,"Mathematics, BERT, Git, Vector Databases, Hugging Face","Scikit-Learn, Docker, REST APIs",79000,98000,USD,"Role Overview:
+Design, build, and deploy production-grade machine learning models. Collaborate with data engineering and product teams to integrate AI models into high-scale services. Optimize model latency and maintain ML pipelines using MLOps best practices.
+
+Key Responsibilities:
+- Build robust solutions using Mathematics, BERT, Git.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in AI & Machine Learning.
+- Proficiency in Mathematics, BERT, Git, Vector Databases, Hugging Face.
+- Bonus experience in Scikit-Learn, Docker, REST APIs.",2026-08-23
+JOB_0041,Information Security Specialist,Stripe,Cybersecurity,"Bangalore, India",Hybrid,Mid-level,3,"Penetration Testing, Identity & Access Management (IAM), Network Security, Vulnerability Assessment, Splunk, Cryptography","Cloud Security, OWASP, Wireshark",113000,137000,USD,"Role Overview:
+Conduct application security reviews, threat modeling, and ethical hacking/penetration testing to identify security flaws before releases go to production.
+
+Key Responsibilities:
+- Build robust solutions using Penetration Testing, Identity & Access Management (IAM), Network Security.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 3+ years of hands-on experience in Cybersecurity.
+- Proficiency in Penetration Testing, Identity & Access Management (IAM), Network Security, Vulnerability Assessment, Splunk, Cryptography.
+- Bonus experience in Cloud Security, OWASP, Wireshark.",2026-07-16
+JOB_0042,QA Automation Engineer,Salesforce,Quality Assurance,"Seattle, WA",Hybrid,Mid-level,2,"JMeter, Cypress, Python, Docker","Test Automation, Postman",103000,144000,USD,"Role Overview:
+Design, implement, and maintain automated end-to-end and API testing suites. Integrate test automation into CI/CD pipelines to guarantee bug-free releases.
+
+Key Responsibilities:
+- Build robust solutions using JMeter, Cypress, Python.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Quality Assurance.
+- Proficiency in JMeter, Cypress, Python, Docker.
+- Bonus experience in Test Automation, Postman.",2026-08-27
+JOB_0043,Cloud Security Engineer,Shopify,Cybersecurity,"Seattle, WA",Hybrid,Senior-level,8,"Vulnerability Assessment, Network Security, Docker, Cloud Security, Penetration Testing","SIEM, Incident Response, Splunk, Linux",159000,200000,USD,"Role Overview:
+Design and enforce Zero Trust cloud security policies, Identity and Access Management (IAM), and compliance frameworks (SOC2, ISO 27001).
+
+Key Responsibilities:
+- Build robust solutions using Vulnerability Assessment, Network Security, Docker.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 8+ years of hands-on experience in Cybersecurity.
+- Proficiency in Vulnerability Assessment, Network Security, Docker, Cloud Security, Penetration Testing.
+- Bonus experience in SIEM, Incident Response, Splunk, Linux.",2026-07-13
+JOB_0044,Full Stack Developer,Spotify,Software Engineering,"Seattle, WA",Full-time,Mid-level,3,"Go, AWS, GraphQL, TypeScript, Java","Spring Boot, HTML5, FastAPI, Docker",110000,138000,USD,"Role Overview:
+Architect, develop, and maintain scalable web applications and microservices. Write clean, test-driven code and collaborate across agile sprints to deliver responsive, user-centric features.
+
+Key Responsibilities:
+- Build robust solutions using Go, AWS, GraphQL.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 3+ years of hands-on experience in Software Engineering.
+- Proficiency in Go, AWS, GraphQL, TypeScript, Java.
+- Bonus experience in Spring Boot, HTML5, FastAPI, Docker.",2026-09-05
+JOB_0045,Senior Site Reliability Engineer (SRE),Amazon,Cloud & DevOps,"Bangalore, India",Remote,Senior-level,7,"Bash, Jenkins, Grafana, GitHub Actions, Shell Scripting","CI/CD, Kubernetes",182000,259000,USD,"Role Overview:
+Partner with engineering teams to improve release velocity, enforce container security, and implement modern GitOps deployment workflows.
+
+Key Responsibilities:
+- Build robust solutions using Bash, Jenkins, Grafana.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 7+ years of hands-on experience in Cloud & DevOps.
+- Proficiency in Bash, Jenkins, Grafana, GitHub Actions, Shell Scripting.
+- Bonus experience in CI/CD, Kubernetes.",2026-07-29
+JOB_0046,Penetration Tester,Google,Cybersecurity,"Hyderabad, India",Remote,Lead / Principal,14,"Network Security, Incident Response, Firewalls, Splunk, Vulnerability Assessment, Docker","Wireshark, Cryptography, Cloud Security, Linux",235000,298000,USD,"Role Overview:
+Design and enforce Zero Trust cloud security policies, Identity and Access Management (IAM), and compliance frameworks (SOC2, ISO 27001).
+
+Key Responsibilities:
+- Build robust solutions using Network Security, Incident Response, Firewalls.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 14+ years of hands-on experience in Cybersecurity.
+- Proficiency in Network Security, Incident Response, Firewalls, Splunk, Vulnerability Assessment, Docker.
+- Bonus experience in Wireshark, Cryptography, Cloud Security, Linux.",2026-08-05
+JOB_0047,Senior Product Designer,Amazon,Product & Design,"Seattle, WA",Hybrid,Mid-level,4,"Design Systems, User Research, Wireframing, Prototyping, Data Analytics, Scrum","Jira, Product Strategy",112000,143000,USD,"Role Overview:
+Create intuitive wireframes, interactive prototypes, and design systems in Figma. Lead user testing sessions and translate user feedback into delightful UI/UX experiences.
+
+Key Responsibilities:
+- Build robust solutions using Design Systems, User Research, Wireframing.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 4+ years of hands-on experience in Product & Design.
+- Proficiency in Design Systems, User Research, Wireframing, Prototyping, Data Analytics, Scrum.
+- Bonus experience in Jira, Product Strategy.",2026-07-16
+JOB_0048,Performance Test Engineer,NextGen AI Labs,Quality Assurance,"Austin, TX",Full-time,Senior-level,8,"Postman, Test Automation, JavaScript, JMeter, REST APIs","Git, CI/CD",152000,190000,USD,"Role Overview:
+Develop comprehensive test strategies, test plans, and automation frameworks to ensure maximum test coverage across web and mobile platforms.
+
+Key Responsibilities:
+- Build robust solutions using Postman, Test Automation, JavaScript.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 8+ years of hands-on experience in Quality Assurance.
+- Proficiency in Postman, Test Automation, JavaScript, JMeter, REST APIs.
+- Bonus experience in Git, CI/CD.",2026-07-17
+JOB_0049,Platform Engineer,CloudScale Technologies,Cloud & DevOps,"Toronto, Canada",Full-time,Entry-level,2,"GCP, Jenkins, ArgoCD, Docker, Python, Kubernetes","AWS, Bash",78000,96000,USD,"Role Overview:
+Automate cloud infrastructure provisioning using Infrastructure as Code (Terraform) and manage production Kubernetes clusters. Implement robust CI/CD pipelines to streamline deployments.
+
+Key Responsibilities:
+- Build robust solutions using GCP, Jenkins, ArgoCD.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Cloud & DevOps.
+- Proficiency in GCP, Jenkins, ArgoCD, Docker, Python, Kubernetes.
+- Bonus experience in AWS, Bash.",2026-08-09
+JOB_0050,UI/UX Designer,Adobe,Product & Design,"Toronto, Canada",Hybrid,Mid-level,5,"Data Analytics, SQL, User Research, Prototyping, Agile","A/B Testing, Design Systems",117000,144000,USD,"Role Overview:
+Define product roadmaps, prioritize feature backlogs, and work closely with engineering, design, and business stakeholders to bring innovative digital products to market.
+
+Key Responsibilities:
+- Build robust solutions using Data Analytics, SQL, User Research.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in Product & Design.
+- Proficiency in Data Analytics, SQL, User Research, Prototyping, Agile.
+- Bonus experience in A/B Testing, Design Systems.",2026-07-26
+JOB_0051,Performance Test Engineer,Snowflake,Quality Assurance,"Austin, TX",Hybrid,Senior-level,7,"PyTest, SQL, Playwright, REST APIs, Test Automation, Agile","JavaScript, JMeter, Postman",145000,186000,USD,"Role Overview:
+Design, implement, and maintain automated end-to-end and API testing suites. Integrate test automation into CI/CD pipelines to guarantee bug-free releases.
+
+Key Responsibilities:
+- Build robust solutions using PyTest, SQL, Playwright.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 7+ years of hands-on experience in Quality Assurance.
+- Proficiency in PyTest, SQL, Playwright, REST APIs, Test Automation, Agile.
+- Bonus experience in JavaScript, JMeter, Postman.",2026-08-22
+JOB_0052,Mobile App Developer (Flutter/React Native),Airbnb,Software Engineering,"New York, NY",Full-time,Mid-level,5,"Redis, Next.js, Tailwind CSS, Node.js, REST APIs, JavaScript","CI/CD, Microservices, PostgreSQL",124000,176000,USD,"Role Overview:
+Build robust backend systems and RESTful/GraphQL APIs handling high concurrency. Ensure low latency, database query optimization, and secure user authentication workflows.
+
+Key Responsibilities:
+- Build robust solutions using Redis, Next.js, Tailwind CSS.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in Software Engineering.
+- Proficiency in Redis, Next.js, Tailwind CSS, Node.js, REST APIs, JavaScript.
+- Bonus experience in CI/CD, Microservices, PostgreSQL.",2026-07-15
+JOB_0053,Cloud Security Engineer,Google,Cybersecurity,"Toronto, Canada",Remote,Mid-level,3,"Incident Response, Splunk, Linux, Vulnerability Assessment","Python, Penetration Testing, Docker",125000,177000,USD,"Role Overview:
+Conduct application security reviews, threat modeling, and ethical hacking/penetration testing to identify security flaws before releases go to production.
+
+Key Responsibilities:
+- Build robust solutions using Incident Response, Splunk, Linux.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 3+ years of hands-on experience in Cybersecurity.
+- Proficiency in Incident Response, Splunk, Linux, Vulnerability Assessment.
+- Bonus experience in Python, Penetration Testing, Docker.",2026-07-29
+JOB_0054,Product Lead,CloudScale Technologies,Product & Design,"Seattle, WA",Hybrid,Mid-level,3,"Usability Testing, Scrum, Agile, Jira, Figma, Prototyping","Roadmapping, SQL, UI Design, Data Analytics",116000,165000,USD,"Role Overview:
+Define product roadmaps, prioritize feature backlogs, and work closely with engineering, design, and business stakeholders to bring innovative digital products to market.
+
+Key Responsibilities:
+- Build robust solutions using Usability Testing, Scrum, Agile.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 3+ years of hands-on experience in Product & Design.
+- Proficiency in Usability Testing, Scrum, Agile, Jira, Figma, Prototyping.
+- Bonus experience in Roadmapping, SQL, UI Design, Data Analytics.",2026-07-29
+JOB_0055,QA Automation Engineer,Databricks,Quality Assurance,"San Francisco, CA",Hybrid,Mid-level,3,"JavaScript, Playwright, Docker, Cypress, JMeter, Postman","CI/CD, Python, REST APIs",108000,133000,USD,"Role Overview:
+Conduct performance, load, and stress testing using JMeter to identify bottlenecks in microservices. Partner with developers to resolve defects early in the SDLC.
+
+Key Responsibilities:
+- Build robust solutions using JavaScript, Playwright, Docker.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 3+ years of hands-on experience in Quality Assurance.
+- Proficiency in JavaScript, Playwright, Docker, Cypress, JMeter, Postman.
+- Bonus experience in CI/CD, Python, REST APIs.",2026-08-18
+JOB_0056,Platform Engineer,Stripe,Cloud & DevOps,"Berlin, Germany",Remote,Senior-level,8,"ArgoCD, GCP, Terraform, Bash, Prometheus","Jenkins, Azure, Ansible, Linux",185000,243000,USD,"Role Overview:
+Ensure high availability, uptime, and incident response for globally distributed cloud platforms. Monitor system telemetry with Prometheus/Grafana and optimize cloud cost governance.
+
+Key Responsibilities:
+- Build robust solutions using ArgoCD, GCP, Terraform.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 8+ years of hands-on experience in Cloud & DevOps.
+- Proficiency in ArgoCD, GCP, Terraform, Bash, Prometheus.
+- Bonus experience in Jenkins, Azure, Ansible, Linux.",2026-07-21
+JOB_0057,Analytics Engineer,Meta,Data Engineering,Remote - Global,Full-time,Mid-level,4,"Python, ETL Pipelines, Snowflake, Scala, Databricks, Hadoop","Data Modeling, Git, PostgreSQL",128000,182000,USD,"Role Overview:
+Design, construct, and monitor automated ETL/ELT pipelines processing terabytes of data daily. Maintain data warehouse schemas and guarantee high data quality for analytics.
+
+Key Responsibilities:
+- Build robust solutions using Python, ETL Pipelines, Snowflake.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 4+ years of hands-on experience in Data Engineering.
+- Proficiency in Python, ETL Pipelines, Snowflake, Scala, Databricks, Hadoop.
+- Bonus experience in Data Modeling, Git, PostgreSQL.",2026-08-16
+JOB_0058,Senior QA Specialist,Airbnb,Quality Assurance,"Berlin, Germany",Remote,Mid-level,3,"Cypress, Java, Agile, REST APIs, Selenium, JMeter","JavaScript, Playwright",95000,121000,USD,"Role Overview:
+Develop comprehensive test strategies, test plans, and automation frameworks to ensure maximum test coverage across web and mobile platforms.
+
+Key Responsibilities:
+- Build robust solutions using Cypress, Java, Agile.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 3+ years of hands-on experience in Quality Assurance.
+- Proficiency in Cypress, Java, Agile, REST APIs, Selenium, JMeter.
+- Bonus experience in JavaScript, Playwright.",2026-08-04
+JOB_0059,Python Developer,Apple,Software Engineering,"Austin, TX",Hybrid,Mid-level,4,"REST APIs, Go, PostgreSQL, React","GraphQL, TypeScript, Node.js",122000,153000,USD,"Role Overview:
+Create elegant, intuitive, and accessible frontend interfaces using modern UI frameworks. Integrate with backend APIs and optimize web vital performance metrics.
+
+Key Responsibilities:
+- Build robust solutions using REST APIs, Go, PostgreSQL.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 4+ years of hands-on experience in Software Engineering.
+- Proficiency in REST APIs, Go, PostgreSQL, React.
+- Bonus experience in GraphQL, TypeScript, Node.js.",2026-08-24
+JOB_0060,Senior Product Designer,FinTech Innovations,Product & Design,"Austin, TX",Hybrid,Entry-level,1,"SQL, Figma, Data Analytics, Wireframing","Roadmapping, Scrum, Prototyping",74000,106000,USD,"Role Overview:
+Define product roadmaps, prioritize feature backlogs, and work closely with engineering, design, and business stakeholders to bring innovative digital products to market.
+
+Key Responsibilities:
+- Build robust solutions using SQL, Figma, Data Analytics.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 1+ years of hands-on experience in Product & Design.
+- Proficiency in SQL, Figma, Data Analytics, Wireframing.
+- Bonus experience in Roadmapping, Scrum, Prototyping.",2026-08-21
+JOB_0061,iOS Developer (Swift),Google,Software Engineering,"London, UK",Hybrid,Lead / Principal,9,"Tailwind CSS, GraphQL, AWS, Go, Kafka, Docker","React, Node.js",218000,264000,USD,"Role Overview:
+Build robust backend systems and RESTful/GraphQL APIs handling high concurrency. Ensure low latency, database query optimization, and secure user authentication workflows.
+
+Key Responsibilities:
+- Build robust solutions using Tailwind CSS, GraphQL, AWS.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 9+ years of hands-on experience in Software Engineering.
+- Proficiency in Tailwind CSS, GraphQL, AWS, Go, Kafka, Docker.
+- Bonus experience in React, Node.js.",2026-07-16
+JOB_0062,Data Scientist,CloudScale Technologies,AI & Machine Learning,"Austin, TX",Remote,Mid-level,4,"NLP, C++, OpenCV, BERT, Pandas, Deep Learning","Scikit-Learn, Spark, REST APIs, Vector Databases",123000,159000,USD,"Role Overview:
+Lead the exploration, development, and fine-tuning of deep learning models and large language models (LLMs). Benchmark model accuracy, build data preparation pipelines, and deploy inference microservices.
+
+Key Responsibilities:
+- Build robust solutions using NLP, C++, OpenCV.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 4+ years of hands-on experience in AI & Machine Learning.
+- Proficiency in NLP, C++, OpenCV, BERT, Pandas, Deep Learning.
+- Bonus experience in Scikit-Learn, Spark, REST APIs, Vector Databases.",2026-08-06
+JOB_0063,Golang Backend Engineer,Meta,Software Engineering,"Berlin, Germany",Hybrid,Mid-level,4,"Spring Boot, FastAPI, React, GraphQL","TypeScript, CI/CD, Python",109000,140000,USD,"Role Overview:
+Architect, develop, and maintain scalable web applications and microservices. Write clean, test-driven code and collaborate across agile sprints to deliver responsive, user-centric features.
+
+Key Responsibilities:
+- Build robust solutions using Spring Boot, FastAPI, React.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 4+ years of hands-on experience in Software Engineering.
+- Proficiency in Spring Boot, FastAPI, React, GraphQL.
+- Bonus experience in TypeScript, CI/CD, Python.",2026-08-28
+JOB_0064,Information Security Specialist,Amazon,Cybersecurity,"Austin, TX",Remote,Mid-level,3,"Incident Response, Vulnerability Assessment, Network Security, Splunk, Wireshark","Firewalls, OWASP",114000,142000,USD,"Role Overview:
+Design and enforce Zero Trust cloud security policies, Identity and Access Management (IAM), and compliance frameworks (SOC2, ISO 27001).
+
+Key Responsibilities:
+- Build robust solutions using Incident Response, Vulnerability Assessment, Network Security.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 3+ years of hands-on experience in Cybersecurity.
+- Proficiency in Incident Response, Vulnerability Assessment, Network Security, Splunk, Wireshark.
+- Bonus experience in Firewalls, OWASP.",2026-09-02
+JOB_0065,Lead AI Researcher,Google,AI & Machine Learning,"San Francisco, CA",Remote,Mid-level,2,"PyTorch, Pandas, OpenCV, Git","Scikit-Learn, TensorFlow, Spark",132000,170000,USD,"Role Overview:
+Develop predictive models and natural language processing solutions to power intelligent enterprise products. Extract insights from complex multimodal datasets and conduct statistical hypothesis testing.
+
+Key Responsibilities:
+- Build robust solutions using PyTorch, Pandas, OpenCV.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in AI & Machine Learning.
+- Proficiency in PyTorch, Pandas, OpenCV, Git.
+- Bonus experience in Scikit-Learn, TensorFlow, Spark.",2026-07-15
+JOB_0066,ETL Developer,Airbnb,Data Engineering,"London, UK",Hybrid,Senior-level,7,"Python, SQL, PostgreSQL, Data Modeling, Kafka","ETL Pipelines, Hadoop, Git, Docker",181000,237000,USD,"Role Overview:
+Design, construct, and monitor automated ETL/ELT pipelines processing terabytes of data daily. Maintain data warehouse schemas and guarantee high data quality for analytics.
+
+Key Responsibilities:
+- Build robust solutions using Python, SQL, PostgreSQL.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 7+ years of hands-on experience in Data Engineering.
+- Proficiency in Python, SQL, PostgreSQL, Data Modeling, Kafka.
+- Bonus experience in ETL Pipelines, Hadoop, Git, Docker.",2026-07-29
+JOB_0067,Information Security Specialist,Amazon,Cybersecurity,"Pune, India",Hybrid,Mid-level,4,"OWASP, Splunk, Cryptography, Docker, Vulnerability Assessment","Python, Penetration Testing, Cloud Security, Firewalls",121000,172000,USD,"Role Overview:
+Design and enforce Zero Trust cloud security policies, Identity and Access Management (IAM), and compliance frameworks (SOC2, ISO 27001).
+
+Key Responsibilities:
+- Build robust solutions using OWASP, Splunk, Cryptography.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 4+ years of hands-on experience in Cybersecurity.
+- Proficiency in OWASP, Splunk, Cryptography, Docker, Vulnerability Assessment.
+- Bonus experience in Python, Penetration Testing, Cloud Security, Firewalls.",2026-08-24
+JOB_0068,Software Development Engineer in Test (SDET),Spotify,Quality Assurance,"Seattle, WA",Remote,Mid-level,5,"Python, JavaScript, Postman, Docker, Git","Java, Agile, Playwright",104000,137000,USD,"Role Overview:
+Design, implement, and maintain automated end-to-end and API testing suites. Integrate test automation into CI/CD pipelines to guarantee bug-free releases.
+
+Key Responsibilities:
+- Build robust solutions using Python, JavaScript, Postman.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in Quality Assurance.
+- Proficiency in Python, JavaScript, Postman, Docker, Git.
+- Bonus experience in Java, Agile, Playwright.",2026-08-31
+JOB_0069,Senior ML Engineer,Spotify,AI & Machine Learning,"Hyderabad, India",Hybrid,Senior-level,5,"C++, LangChain, Deep Learning, Scikit-Learn, OpenCV, SQL","Vector Databases, PyTorch, Hugging Face, Spark",185000,227000,USD,"Role Overview:
+Develop predictive models and natural language processing solutions to power intelligent enterprise products. Extract insights from complex multimodal datasets and conduct statistical hypothesis testing.
+
+Key Responsibilities:
+- Build robust solutions using C++, LangChain, Deep Learning.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in AI & Machine Learning.
+- Proficiency in C++, LangChain, Deep Learning, Scikit-Learn, OpenCV, SQL.
+- Bonus experience in Vector Databases, PyTorch, Hugging Face, Spark.",2026-07-22
+JOB_0070,iOS Developer (Swift),Airbnb,Software Engineering,"Hyderabad, India",Hybrid,Senior-level,7,"HTML5, Java, Docker, Git","CSS3, Tailwind CSS, Next.js",156000,223000,USD,"Role Overview:
+Create elegant, intuitive, and accessible frontend interfaces using modern UI frameworks. Integrate with backend APIs and optimize web vital performance metrics.
+
+Key Responsibilities:
+- Build robust solutions using HTML5, Java, Docker.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 7+ years of hands-on experience in Software Engineering.
+- Proficiency in HTML5, Java, Docker, Git.
+- Bonus experience in CSS3, Tailwind CSS, Next.js.",2026-07-26
+JOB_0071,Lead AI Researcher,Stripe,AI & Machine Learning,"Toronto, Canada",Hybrid,Lead / Principal,10,"Pandas, BERT, Deep Learning, FastAPI","TensorFlow, Mathematics",275000,397000,USD,"Role Overview:
+Design, build, and deploy production-grade machine learning models. Collaborate with data engineering and product teams to integrate AI models into high-scale services. Optimize model latency and maintain ML pipelines using MLOps best practices.
+
+Key Responsibilities:
+- Build robust solutions using Pandas, BERT, Deep Learning.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 10+ years of hands-on experience in AI & Machine Learning.
+- Proficiency in Pandas, BERT, Deep Learning, FastAPI.
+- Bonus experience in TensorFlow, Mathematics.",2026-08-25
+JOB_0072,Information Security Specialist,Salesforce,Cybersecurity,"New York, NY",Full-time,Mid-level,4,"Linux, Incident Response, Vulnerability Assessment, Identity & Access Management (IAM), Penetration Testing","Network Security, Wireshark, OWASP, Python",121000,166000,USD,"Role Overview:
+Conduct application security reviews, threat modeling, and ethical hacking/penetration testing to identify security flaws before releases go to production.
+
+Key Responsibilities:
+- Build robust solutions using Linux, Incident Response, Vulnerability Assessment.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 4+ years of hands-on experience in Cybersecurity.
+- Proficiency in Linux, Incident Response, Vulnerability Assessment, Identity & Access Management (IAM), Penetration Testing.
+- Bonus experience in Network Security, Wireshark, OWASP, Python.",2026-08-06
+JOB_0073,Senior Product Designer,Coinbase,Product & Design,"London, UK",Full-time,Mid-level,3,"Wireframing, Prototyping, Figma, Scrum, Roadmapping, A/B Testing","Data Analytics, Jira",104000,135000,USD,"Role Overview:
+Analyze user engagement metrics, conduct A/B tests, and drive data-informed product enhancements to maximize customer satisfaction and business growth.
+
+Key Responsibilities:
+- Build robust solutions using Wireframing, Prototyping, Figma.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 3+ years of hands-on experience in Product & Design.
+- Proficiency in Wireframing, Prototyping, Figma, Scrum, Roadmapping, A/B Testing.
+- Bonus experience in Data Analytics, Jira.",2026-07-12
+JOB_0074,Data Scientist,Databricks,AI & Machine Learning,Remote - Global,Remote,Senior-level,7,"Python, Spark, OpenCV, NumPy, Pandas","FastAPI, C++",197000,261000,USD,"Role Overview:
+Develop predictive models and natural language processing solutions to power intelligent enterprise products. Extract insights from complex multimodal datasets and conduct statistical hypothesis testing.
+
+Key Responsibilities:
+- Build robust solutions using Python, Spark, OpenCV.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 7+ years of hands-on experience in AI & Machine Learning.
+- Proficiency in Python, Spark, OpenCV, NumPy, Pandas.
+- Bonus experience in FastAPI, C++.",2026-08-29
+JOB_0075,DevOps Engineer,Salesforce,Cloud & DevOps,"Toronto, Canada",Hybrid,Mid-level,5,"Helm, Python, Grafana, Git","Jenkins, Kubernetes, Linux",116000,149000,USD,"Role Overview:
+Partner with engineering teams to improve release velocity, enforce container security, and implement modern GitOps deployment workflows.
+
+Key Responsibilities:
+- Build robust solutions using Helm, Python, Grafana.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in Cloud & DevOps.
+- Proficiency in Helm, Python, Grafana, Git.
+- Bonus experience in Jenkins, Kubernetes, Linux.",2026-08-07
+JOB_0076,Senior QA Specialist,Amazon,Quality Assurance,"New York, NY",Full-time,Entry-level,2,"Playwright, Postman, SQL, Java, CI/CD","JavaScript, Python, Git, PyTest",59000,80000,USD,"Role Overview:
+Develop comprehensive test strategies, test plans, and automation frameworks to ensure maximum test coverage across web and mobile platforms.
+
+Key Responsibilities:
+- Build robust solutions using Playwright, Postman, SQL.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Quality Assurance.
+- Proficiency in Playwright, Postman, SQL, Java, CI/CD.
+- Bonus experience in JavaScript, Python, Git, PyTest.",2026-08-10
+JOB_0077,Golang Backend Engineer,Atlassian,Software Engineering,"Toronto, Canada",Remote,Entry-level,0,"Django, CSS3, Node.js, Tailwind CSS, TypeScript","Kafka, REST APIs",73000,98000,USD,"Role Overview:
+Create elegant, intuitive, and accessible frontend interfaces using modern UI frameworks. Integrate with backend APIs and optimize web vital performance metrics.
+
+Key Responsibilities:
+- Build robust solutions using Django, CSS3, Node.js.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 0+ years of hands-on experience in Software Engineering.
+- Proficiency in Django, CSS3, Node.js, Tailwind CSS, TypeScript.
+- Bonus experience in Kafka, REST APIs.",2026-08-06
+JOB_0078,User Researcher,Nvidia,Product & Design,"Berlin, Germany",Hybrid,Senior-level,7,"Figma, Data Analytics, Design Systems, Roadmapping","Scrum, Jira, Product Strategy",158000,193000,USD,"Role Overview:
+Create intuitive wireframes, interactive prototypes, and design systems in Figma. Lead user testing sessions and translate user feedback into delightful UI/UX experiences.
+
+Key Responsibilities:
+- Build robust solutions using Figma, Data Analytics, Design Systems.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 7+ years of hands-on experience in Product & Design.
+- Proficiency in Figma, Data Analytics, Design Systems, Roadmapping.
+- Bonus experience in Scrum, Jira, Product Strategy.",2026-08-06
+JOB_0079,Machine Learning Engineer,Atlassian,AI & Machine Learning,Remote - US,Remote,Mid-level,2,"Git, FastAPI, AWS SageMaker, BERT, C++, PyTorch","Deep Learning, Docker, LangChain, Hugging Face",132000,163000,USD,"Role Overview:
+Design, build, and deploy production-grade machine learning models. Collaborate with data engineering and product teams to integrate AI models into high-scale services. Optimize model latency and maintain ML pipelines using MLOps best practices.
+
+Key Responsibilities:
+- Build robust solutions using Git, FastAPI, AWS SageMaker.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in AI & Machine Learning.
+- Proficiency in Git, FastAPI, AWS SageMaker, BERT, C++, PyTorch.
+- Bonus experience in Deep Learning, Docker, LangChain, Hugging Face.",2026-08-06
+JOB_0080,Computer Vision Specialist,Zomato,AI & Machine Learning,"Hyderabad, India",Remote,Entry-level,2,"Git, Mathematics, Vector Databases, NumPy, SQL","Deep Learning, Hugging Face, FastAPI",82000,105000,USD,"Role Overview:
+Develop predictive models and natural language processing solutions to power intelligent enterprise products. Extract insights from complex multimodal datasets and conduct statistical hypothesis testing.
+
+Key Responsibilities:
+- Build robust solutions using Git, Mathematics, Vector Databases.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in AI & Machine Learning.
+- Proficiency in Git, Mathematics, Vector Databases, NumPy, SQL.
+- Bonus experience in Deep Learning, Hugging Face, FastAPI.",2026-07-12
+JOB_0081,Senior QA Specialist,Amazon,Quality Assurance,"San Francisco, CA",Hybrid,Mid-level,5,"Java, JavaScript, Cypress, JMeter, Git","Playwright, Docker, PyTest",109000,150000,USD,"Role Overview:
+Conduct performance, load, and stress testing using JMeter to identify bottlenecks in microservices. Partner with developers to resolve defects early in the SDLC.
+
+Key Responsibilities:
+- Build robust solutions using Java, JavaScript, Cypress.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in Quality Assurance.
+- Proficiency in Java, JavaScript, Cypress, JMeter, Git.
+- Bonus experience in Playwright, Docker, PyTest.",2026-07-17
+JOB_0082,Application Security Engineer,FinTech Innovations,Cybersecurity,"Hyderabad, India",Hybrid,Mid-level,4,"Cloud Security, Identity & Access Management (IAM), Docker, Firewalls","OWASP, Penetration Testing, Python, Linux",110000,140000,USD,"Role Overview:
+Monitor security event logs, detect intrusions, and conduct swift incident response protocols. Perform vulnerability scans and security posture assessments across enterprise infrastructure.
+
+Key Responsibilities:
+- Build robust solutions using Cloud Security, Identity & Access Management (IAM), Docker.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 4+ years of hands-on experience in Cybersecurity.
+- Proficiency in Cloud Security, Identity & Access Management (IAM), Docker, Firewalls.
+- Bonus experience in OWASP, Penetration Testing, Python, Linux.",2026-07-30
+JOB_0083,Performance Test Engineer,Uber,Quality Assurance,Remote - Global,Remote,Entry-level,1,"Cypress, Git, JavaScript, Agile","JMeter, Playwright, CI/CD, Postman",60000,75000,USD,"Role Overview:
+Develop comprehensive test strategies, test plans, and automation frameworks to ensure maximum test coverage across web and mobile platforms.
+
+Key Responsibilities:
+- Build robust solutions using Cypress, Git, JavaScript.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 1+ years of hands-on experience in Quality Assurance.
+- Proficiency in Cypress, Git, JavaScript, Agile.
+- Bonus experience in JMeter, Playwright, CI/CD, Postman.",2026-08-27
+JOB_0084,Information Security Specialist,Razorpay,Cybersecurity,"Seattle, WA",Hybrid,Mid-level,3,"Splunk, Incident Response, Cloud Security, Cryptography, SIEM","OWASP, Firewalls, Docker, Python",124000,177000,USD,"Role Overview:
+Monitor security event logs, detect intrusions, and conduct swift incident response protocols. Perform vulnerability scans and security posture assessments across enterprise infrastructure.
+
+Key Responsibilities:
+- Build robust solutions using Splunk, Incident Response, Cloud Security.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 3+ years of hands-on experience in Cybersecurity.
+- Proficiency in Splunk, Incident Response, Cloud Security, Cryptography, SIEM.
+- Bonus experience in OWASP, Firewalls, Docker, Python.",2026-08-01
+JOB_0085,User Researcher,Shopify,Product & Design,"Seattle, WA",Hybrid,Senior-level,8,"UI Design, A/B Testing, User Research, Scrum","Product Strategy, Data Analytics",171000,229000,USD,"Role Overview:
+Define product roadmaps, prioritize feature backlogs, and work closely with engineering, design, and business stakeholders to bring innovative digital products to market.
+
+Key Responsibilities:
+- Build robust solutions using UI Design, A/B Testing, User Research.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 8+ years of hands-on experience in Product & Design.
+- Proficiency in UI Design, A/B Testing, User Research, Scrum.
+- Bonus experience in Product Strategy, Data Analytics.",2026-08-23
+JOB_0086,QA Automation Engineer,Databricks,Quality Assurance,"Hyderabad, India",Remote,Mid-level,3,"REST APIs, SQL, PyTest, JavaScript, Selenium","Postman, CI/CD",100000,129000,USD,"Role Overview:
+Conduct performance, load, and stress testing using JMeter to identify bottlenecks in microservices. Partner with developers to resolve defects early in the SDLC.
+
+Key Responsibilities:
+- Build robust solutions using REST APIs, SQL, PyTest.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 3+ years of hands-on experience in Quality Assurance.
+- Proficiency in REST APIs, SQL, PyTest, JavaScript, Selenium.
+- Bonus experience in Postman, CI/CD.",2026-07-14
+JOB_0087,Senior Site Reliability Engineer (SRE),Google,Cloud & DevOps,"San Francisco, CA",Hybrid,Senior-level,7,"Kubernetes, Jenkins, Shell Scripting, Azure","ArgoCD, CI/CD",183000,261000,USD,"Role Overview:
+Automate cloud infrastructure provisioning using Infrastructure as Code (Terraform) and manage production Kubernetes clusters. Implement robust CI/CD pipelines to streamline deployments.
+
+Key Responsibilities:
+- Build robust solutions using Kubernetes, Jenkins, Shell Scripting.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 7+ years of hands-on experience in Cloud & DevOps.
+- Proficiency in Kubernetes, Jenkins, Shell Scripting, Azure.
+- Bonus experience in ArgoCD, CI/CD.",2026-07-25
+JOB_0088,Senior Frontend Engineer,Oracle,Software Engineering,"Toronto, Canada",Full-time,Entry-level,1,"React, JavaScript, Java, Docker","Tailwind CSS, CSS3, GraphQL",68000,96000,USD,"Role Overview:
+Build robust backend systems and RESTful/GraphQL APIs handling high concurrency. Ensure low latency, database query optimization, and secure user authentication workflows.
+
+Key Responsibilities:
+- Build robust solutions using React, JavaScript, Java.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 1+ years of hands-on experience in Software Engineering.
+- Proficiency in React, JavaScript, Java, Docker.
+- Bonus experience in Tailwind CSS, CSS3, GraphQL.",2026-08-16
+JOB_0089,Cybersecurity Analyst,Nvidia,Cybersecurity,"Austin, TX",Remote,Senior-level,7,"Vulnerability Assessment, Linux, SIEM, Docker, Python","Wireshark, Penetration Testing",171000,221000,USD,"Role Overview:
+Design and enforce Zero Trust cloud security policies, Identity and Access Management (IAM), and compliance frameworks (SOC2, ISO 27001).
+
+Key Responsibilities:
+- Build robust solutions using Vulnerability Assessment, Linux, SIEM.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 7+ years of hands-on experience in Cybersecurity.
+- Proficiency in Vulnerability Assessment, Linux, SIEM, Docker, Python.
+- Bonus experience in Wireshark, Penetration Testing.",2026-08-12
+JOB_0090,SOC Analyst Tier 2,Oracle,Cybersecurity,"Bangalore, India",Full-time,Senior-level,5,"Linux, Splunk, Cloud Security, Network Security, Docker, Penetration Testing","Firewalls, SIEM, OWASP",175000,215000,USD,"Role Overview:
+Design and enforce Zero Trust cloud security policies, Identity and Access Management (IAM), and compliance frameworks (SOC2, ISO 27001).
+
+Key Responsibilities:
+- Build robust solutions using Linux, Splunk, Cloud Security.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in Cybersecurity.
+- Proficiency in Linux, Splunk, Cloud Security, Network Security, Docker, Penetration Testing.
+- Bonus experience in Firewalls, SIEM, OWASP.",2026-08-25
+JOB_0091,Senior QA Specialist,Apple,Quality Assurance,"Bangalore, India",Hybrid,Mid-level,3,"PyTest, Git, Playwright, Agile, SQL, Cypress","REST APIs, Selenium, Java",97000,136000,USD,"Role Overview:
+Design, implement, and maintain automated end-to-end and API testing suites. Integrate test automation into CI/CD pipelines to guarantee bug-free releases.
+
+Key Responsibilities:
+- Build robust solutions using PyTest, Git, Playwright.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 3+ years of hands-on experience in Quality Assurance.
+- Proficiency in PyTest, Git, Playwright, Agile, SQL, Cypress.
+- Bonus experience in REST APIs, Selenium, Java.",2026-07-29
+JOB_0092,Kubernetes Specialist,Salesforce,Cloud & DevOps,"Austin, TX",Full-time,Mid-level,3,"Kubernetes, Ansible, GitHub Actions, AWS, Prometheus","Linux, Bash, Shell Scripting",124000,178000,USD,"Role Overview:
+Ensure high availability, uptime, and incident response for globally distributed cloud platforms. Monitor system telemetry with Prometheus/Grafana and optimize cloud cost governance.
+
+Key Responsibilities:
+- Build robust solutions using Kubernetes, Ansible, GitHub Actions.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 3+ years of hands-on experience in Cloud & DevOps.
+- Proficiency in Kubernetes, Ansible, GitHub Actions, AWS, Prometheus.
+- Bonus experience in Linux, Bash, Shell Scripting.",2026-07-20
+JOB_0093,Data Warehouse Architect,Coinbase,Data Engineering,"San Francisco, CA",Hybrid,Senior-level,8,"dbt, Databricks, Scala, SQL","Data Modeling, Docker, Hadoop",169000,222000,USD,"Role Overview:
+Transform raw business data into clean, curated dimensional data models using dbt, Airflow, and cloud data warehouses like Snowflake and BigQuery.
+
+Key Responsibilities:
+- Build robust solutions using dbt, Databricks, Scala.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 8+ years of hands-on experience in Data Engineering.
+- Proficiency in dbt, Databricks, Scala, SQL.
+- Bonus experience in Data Modeling, Docker, Hadoop.",2026-08-05
+JOB_0094,iOS Developer (Swift),Atlassian,Software Engineering,"Seattle, WA",Hybrid,Senior-level,7,"Spring Boot, Tailwind CSS, JavaScript, TypeScript, CI/CD, Redis","MongoDB, Microservices, Django",180000,222000,USD,"Role Overview:
+Create elegant, intuitive, and accessible frontend interfaces using modern UI frameworks. Integrate with backend APIs and optimize web vital performance metrics.
+
+Key Responsibilities:
+- Build robust solutions using Spring Boot, Tailwind CSS, JavaScript.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 7+ years of hands-on experience in Software Engineering.
+- Proficiency in Spring Boot, Tailwind CSS, JavaScript, TypeScript, CI/CD, Redis.
+- Bonus experience in MongoDB, Microservices, Django.",2026-08-21
+JOB_0095,Performance Test Engineer,Microsoft,Quality Assurance,"Pune, India",Hybrid,Entry-level,2,"Agile, JMeter, Selenium, Docker, Playwright","Git, REST APIs, JavaScript",62000,86000,USD,"Role Overview:
+Develop comprehensive test strategies, test plans, and automation frameworks to ensure maximum test coverage across web and mobile platforms.
+
+Key Responsibilities:
+- Build robust solutions using Agile, JMeter, Selenium.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Quality Assurance.
+- Proficiency in Agile, JMeter, Selenium, Docker, Playwright.
+- Bonus experience in Git, REST APIs, JavaScript.",2026-07-17
+JOB_0096,Penetration Tester,Salesforce,Cybersecurity,"San Francisco, CA",Hybrid,Entry-level,0,"Wireshark, Cryptography, OWASP, Python","Incident Response, Penetration Testing, Splunk, Firewalls",76000,95000,USD,"Role Overview:
+Design and enforce Zero Trust cloud security policies, Identity and Access Management (IAM), and compliance frameworks (SOC2, ISO 27001).
+
+Key Responsibilities:
+- Build robust solutions using Wireshark, Cryptography, OWASP.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 0+ years of hands-on experience in Cybersecurity.
+- Proficiency in Wireshark, Cryptography, OWASP, Python.
+- Bonus experience in Incident Response, Penetration Testing, Splunk, Firewalls.",2026-07-27
+JOB_0097,Senior Product Designer,Uber,Product & Design,"Hyderabad, India",Remote,Senior-level,8,"Data Analytics, Figma, UI Design, Roadmapping","Wireframing, Jira, Design Systems, Scrum",171000,242000,USD,"Role Overview:
+Analyze user engagement metrics, conduct A/B tests, and drive data-informed product enhancements to maximize customer satisfaction and business growth.
+
+Key Responsibilities:
+- Build robust solutions using Data Analytics, Figma, UI Design.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 8+ years of hands-on experience in Product & Design.
+- Proficiency in Data Analytics, Figma, UI Design, Roadmapping.
+- Bonus experience in Wireframing, Jira, Design Systems, Scrum.",2026-08-23
+JOB_0098,Product Lead,Netflix,Product & Design,"San Francisco, CA",Remote,Entry-level,0,"UI Design, Data Analytics, Product Strategy, Wireframing","SQL, A/B Testing",69000,97000,USD,"Role Overview:
+Analyze user engagement metrics, conduct A/B tests, and drive data-informed product enhancements to maximize customer satisfaction and business growth.
+
+Key Responsibilities:
+- Build robust solutions using UI Design, Data Analytics, Product Strategy.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 0+ years of hands-on experience in Product & Design.
+- Proficiency in UI Design, Data Analytics, Product Strategy, Wireframing.
+- Bonus experience in SQL, A/B Testing.",2026-07-17
+JOB_0099,Cybersecurity Analyst,Amazon,Cybersecurity,Remote - US,Full-time,Lead / Principal,13,"Python, Incident Response, Docker, Vulnerability Assessment, Penetration Testing","Wireshark, Linux, Firewalls, SIEM",236000,314000,USD,"Role Overview:
+Monitor security event logs, detect intrusions, and conduct swift incident response protocols. Perform vulnerability scans and security posture assessments across enterprise infrastructure.
+
+Key Responsibilities:
+- Build robust solutions using Python, Incident Response, Docker.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 13+ years of hands-on experience in Cybersecurity.
+- Proficiency in Python, Incident Response, Docker, Vulnerability Assessment, Penetration Testing.
+- Bonus experience in Wireshark, Linux, Firewalls, SIEM.",2026-09-03
+JOB_0100,Software Development Engineer in Test (SDET),Swiggy,Quality Assurance,"Pune, India",Full-time,Mid-level,2,"Java, PyTest, Playwright, SQL","JavaScript, Python, CI/CD, Test Automation",108000,152000,USD,"Role Overview:
+Conduct performance, load, and stress testing using JMeter to identify bottlenecks in microservices. Partner with developers to resolve defects early in the SDLC.
+
+Key Responsibilities:
+- Build robust solutions using Java, PyTest, Playwright.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Quality Assurance.
+- Proficiency in Java, PyTest, Playwright, SQL.
+- Bonus experience in JavaScript, Python, CI/CD, Test Automation.",2026-07-21
+JOB_0101,User Researcher,Stripe,Product & Design,"Pune, India",Hybrid,Mid-level,2,"User Research, A/B Testing, Design Systems, Usability Testing, Jira, UI Design","Wireframing, Product Strategy, Prototyping, Data Analytics",105000,151000,USD,"Role Overview:
+Analyze user engagement metrics, conduct A/B tests, and drive data-informed product enhancements to maximize customer satisfaction and business growth.
+
+Key Responsibilities:
+- Build robust solutions using User Research, A/B Testing, Design Systems.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Product & Design.
+- Proficiency in User Research, A/B Testing, Design Systems, Usability Testing, Jira, UI Design.
+- Bonus experience in Wireframing, Product Strategy, Prototyping, Data Analytics.",2026-07-25
+JOB_0102,Associate Product Manager,Swiggy,Product & Design,"London, UK",Full-time,Mid-level,2,"SQL, Scrum, Roadmapping, Design Systems, Data Analytics","Agile, Prototyping, Jira, A/B Testing",105000,128000,USD,"Role Overview:
+Create intuitive wireframes, interactive prototypes, and design systems in Figma. Lead user testing sessions and translate user feedback into delightful UI/UX experiences.
+
+Key Responsibilities:
+- Build robust solutions using SQL, Scrum, Roadmapping.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Product & Design.
+- Proficiency in SQL, Scrum, Roadmapping, Design Systems, Data Analytics.
+- Bonus experience in Agile, Prototyping, Jira, A/B Testing.",2026-08-04
+JOB_0103,Analytics Engineer,Uber,Data Engineering,"San Francisco, CA",Remote,Mid-level,4,"ETL Pipelines, Snowflake, Scala, dbt, BigQuery, Docker","SQL, Data Modeling, Airflow",121000,153000,USD,"Role Overview:
+Design, construct, and monitor automated ETL/ELT pipelines processing terabytes of data daily. Maintain data warehouse schemas and guarantee high data quality for analytics.
+
+Key Responsibilities:
+- Build robust solutions using ETL Pipelines, Snowflake, Scala.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 4+ years of hands-on experience in Data Engineering.
+- Proficiency in ETL Pipelines, Snowflake, Scala, dbt, BigQuery, Docker.
+- Bonus experience in SQL, Data Modeling, Airflow.",2026-07-18
+JOB_0104,Machine Learning Engineer,Databricks,AI & Machine Learning,"New York, NY",Full-time,Entry-level,0,"Mathematics, LangChain, Docker, NumPy, Spark","Git, AWS SageMaker, Vector Databases, Hugging Face",83000,101000,USD,"Role Overview:
+Lead the exploration, development, and fine-tuning of deep learning models and large language models (LLMs). Benchmark model accuracy, build data preparation pipelines, and deploy inference microservices.
+
+Key Responsibilities:
+- Build robust solutions using Mathematics, LangChain, Docker.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 0+ years of hands-on experience in AI & Machine Learning.
+- Proficiency in Mathematics, LangChain, Docker, NumPy, Spark.
+- Bonus experience in Git, AWS SageMaker, Vector Databases, Hugging Face.",2026-08-10
+JOB_0105,Senior Data Platform Engineer,Uber,Data Engineering,"London, UK",Hybrid,Entry-level,1,"Git, Databricks, BigQuery, Python, SQL","Kafka, Apache Spark, Snowflake, dbt",79000,102000,USD,"Role Overview:
+Build event-driven streaming pipelines using Kafka and Spark. Scale data platform infrastructure to empower data scientists and business intelligence teams.
+
+Key Responsibilities:
+- Build robust solutions using Git, Databricks, BigQuery.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 1+ years of hands-on experience in Data Engineering.
+- Proficiency in Git, Databricks, BigQuery, Python, SQL.
+- Bonus experience in Kafka, Apache Spark, Snowflake, dbt.",2026-07-12
+JOB_0106,SOC Analyst Tier 2,Uber,Cybersecurity,"San Francisco, CA",Hybrid,Entry-level,2,"Splunk, Identity & Access Management (IAM), Vulnerability Assessment, Firewalls, Incident Response","Penetration Testing, Wireshark, Cloud Security, SIEM",73000,106000,USD,"Role Overview:
+Design and enforce Zero Trust cloud security policies, Identity and Access Management (IAM), and compliance frameworks (SOC2, ISO 27001).
+
+Key Responsibilities:
+- Build robust solutions using Splunk, Identity & Access Management (IAM), Vulnerability Assessment.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Cybersecurity.
+- Proficiency in Splunk, Identity & Access Management (IAM), Vulnerability Assessment, Firewalls, Incident Response.
+- Bonus experience in Penetration Testing, Wireshark, Cloud Security, SIEM.",2026-08-01
+JOB_0107,Software Development Engineer in Test (SDET),Uber,Quality Assurance,"London, UK",Full-time,Mid-level,2,"Git, Agile, REST APIs, Test Automation","SQL, Playwright",103000,137000,USD,"Role Overview:
+Conduct performance, load, and stress testing using JMeter to identify bottlenecks in microservices. Partner with developers to resolve defects early in the SDLC.
+
+Key Responsibilities:
+- Build robust solutions using Git, Agile, REST APIs.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Quality Assurance.
+- Proficiency in Git, Agile, REST APIs, Test Automation.
+- Bonus experience in SQL, Playwright.",2026-08-17
+JOB_0108,Senior Site Reliability Engineer (SRE),Salesforce,Cloud & DevOps,"London, UK",Hybrid,Mid-level,5,"Jenkins, Shell Scripting, Docker, Prometheus, Ansible, Helm","Kubernetes, Linux, Git, Azure",130000,180000,USD,"Role Overview:
+Partner with engineering teams to improve release velocity, enforce container security, and implement modern GitOps deployment workflows.
+
+Key Responsibilities:
+- Build robust solutions using Jenkins, Shell Scripting, Docker.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in Cloud & DevOps.
+- Proficiency in Jenkins, Shell Scripting, Docker, Prometheus, Ansible, Helm.
+- Bonus experience in Kubernetes, Linux, Git, Azure.",2026-08-18
+JOB_0109,Generative AI / LLM Engineer,Stripe,AI & Machine Learning,"Berlin, Germany",Remote,Senior-level,8,"REST APIs, Vector Databases, FastAPI, Pandas","Kubernetes, PyTorch, Scikit-Learn, Docker",177000,226000,USD,"Role Overview:
+Design, build, and deploy production-grade machine learning models. Collaborate with data engineering and product teams to integrate AI models into high-scale services. Optimize model latency and maintain ML pipelines using MLOps best practices.
+
+Key Responsibilities:
+- Build robust solutions using REST APIs, Vector Databases, FastAPI.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 8+ years of hands-on experience in AI & Machine Learning.
+- Proficiency in REST APIs, Vector Databases, FastAPI, Pandas.
+- Bonus experience in Kubernetes, PyTorch, Scikit-Learn, Docker.",2026-08-04
+JOB_0110,Associate Product Manager,Spotify,Product & Design,"Austin, TX",Full-time,Senior-level,5,"SQL, Agile, Usability Testing, Wireframing, Roadmapping, Data Analytics","UI Design, Prototyping",157000,195000,USD,"Role Overview:
+Analyze user engagement metrics, conduct A/B tests, and drive data-informed product enhancements to maximize customer satisfaction and business growth.
+
+Key Responsibilities:
+- Build robust solutions using SQL, Agile, Usability Testing.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in Product & Design.
+- Proficiency in SQL, Agile, Usability Testing, Wireframing, Roadmapping, Data Analytics.
+- Bonus experience in UI Design, Prototyping.",2026-07-30
+JOB_0111,Penetration Tester,Flipkart,Cybersecurity,"Toronto, Canada",Hybrid,Mid-level,3,"OWASP, Splunk, SIEM, Identity & Access Management (IAM)","Cloud Security, Incident Response, Cryptography",115000,148000,USD,"Role Overview:
+Design and enforce Zero Trust cloud security policies, Identity and Access Management (IAM), and compliance frameworks (SOC2, ISO 27001).
+
+Key Responsibilities:
+- Build robust solutions using OWASP, Splunk, SIEM.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 3+ years of hands-on experience in Cybersecurity.
+- Proficiency in OWASP, Splunk, SIEM, Identity & Access Management (IAM).
+- Bonus experience in Cloud Security, Incident Response, Cryptography.",2026-07-26
+JOB_0112,DevOps Engineer,Cisco,Cloud & DevOps,"Berlin, Germany",Full-time,Senior-level,8,"Jenkins, Kubernetes, Git, Terraform, Prometheus","Bash, CI/CD",184000,255000,USD,"Role Overview:
+Automate cloud infrastructure provisioning using Infrastructure as Code (Terraform) and manage production Kubernetes clusters. Implement robust CI/CD pipelines to streamline deployments.
+
+Key Responsibilities:
+- Build robust solutions using Jenkins, Kubernetes, Git.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 8+ years of hands-on experience in Cloud & DevOps.
+- Proficiency in Jenkins, Kubernetes, Git, Terraform, Prometheus.
+- Bonus experience in Bash, CI/CD.",2026-07-21
+JOB_0113,Senior QA Specialist,CyberShield Solutions,Quality Assurance,"Austin, TX",Hybrid,Entry-level,2,"REST APIs, Python, Selenium, Git, Test Automation, Docker","Agile, SQL, Cypress, JMeter",62000,82000,USD,"Role Overview:
+Develop comprehensive test strategies, test plans, and automation frameworks to ensure maximum test coverage across web and mobile platforms.
+
+Key Responsibilities:
+- Build robust solutions using REST APIs, Python, Selenium.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Quality Assurance.
+- Proficiency in REST APIs, Python, Selenium, Git, Test Automation, Docker.
+- Bonus experience in Agile, SQL, Cypress, JMeter.",2026-08-27
+JOB_0114,Full Stack Developer,FinTech Innovations,Software Engineering,"Austin, TX",Remote,Mid-level,5,"FastAPI, Go, PostgreSQL, CI/CD, Tailwind CSS","JavaScript, TypeScript, Java, CSS3",124000,154000,USD,"Role Overview:
+Architect, develop, and maintain scalable web applications and microservices. Write clean, test-driven code and collaborate across agile sprints to deliver responsive, user-centric features.
+
+Key Responsibilities:
+- Build robust solutions using FastAPI, Go, PostgreSQL.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in Software Engineering.
+- Proficiency in FastAPI, Go, PostgreSQL, CI/CD, Tailwind CSS.
+- Bonus experience in JavaScript, TypeScript, Java, CSS3.",2026-09-05
+JOB_0115,MLOps Engineer,InMobi,AI & Machine Learning,"Seattle, WA",Remote,Lead / Principal,14,"Python, Hugging Face, BERT, Vector Databases, Scikit-Learn","LangChain, NLP",263000,358000,USD,"Role Overview:
+Develop predictive models and natural language processing solutions to power intelligent enterprise products. Extract insights from complex multimodal datasets and conduct statistical hypothesis testing.
+
+Key Responsibilities:
+- Build robust solutions using Python, Hugging Face, BERT.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 14+ years of hands-on experience in AI & Machine Learning.
+- Proficiency in Python, Hugging Face, BERT, Vector Databases, Scikit-Learn.
+- Bonus experience in LangChain, NLP.",2026-08-09
+JOB_0116,Software Engineer II,Shopify,Software Engineering,Remote - US,Remote,Senior-level,7,"GraphQL, Tailwind CSS, Spring Boot, Django","Python, PostgreSQL, Go, FastAPI",160000,226000,USD,"Role Overview:
+Build robust backend systems and RESTful/GraphQL APIs handling high concurrency. Ensure low latency, database query optimization, and secure user authentication workflows.
+
+Key Responsibilities:
+- Build robust solutions using GraphQL, Tailwind CSS, Spring Boot.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 7+ years of hands-on experience in Software Engineering.
+- Proficiency in GraphQL, Tailwind CSS, Spring Boot, Django.
+- Bonus experience in Python, PostgreSQL, Go, FastAPI.",2026-08-30
+JOB_0117,ETL Developer,Snowflake,Data Engineering,"Hyderabad, India",Full-time,Senior-level,6,"Hadoop, PostgreSQL, Python, Snowflake","Kafka, Airflow, Git",182000,262000,USD,"Role Overview:
+Build event-driven streaming pipelines using Kafka and Spark. Scale data platform infrastructure to empower data scientists and business intelligence teams.
+
+Key Responsibilities:
+- Build robust solutions using Hadoop, PostgreSQL, Python.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 6+ years of hands-on experience in Data Engineering.
+- Proficiency in Hadoop, PostgreSQL, Python, Snowflake.
+- Bonus experience in Kafka, Airflow, Git.",2026-08-15
+JOB_0118,User Researcher,Google,Product & Design,Remote - US,Hybrid,Senior-level,5,"Data Analytics, Scrum, User Research, Prototyping, Roadmapping, SQL","Design Systems, Figma",165000,237000,USD,"Role Overview:
+Create intuitive wireframes, interactive prototypes, and design systems in Figma. Lead user testing sessions and translate user feedback into delightful UI/UX experiences.
+
+Key Responsibilities:
+- Build robust solutions using Data Analytics, Scrum, User Research.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in Product & Design.
+- Proficiency in Data Analytics, Scrum, User Research, Prototyping, Roadmapping, SQL.
+- Bonus experience in Design Systems, Figma.",2026-08-17
+JOB_0119,Python Developer,FinTech Innovations,Software Engineering,"Pune, India",Full-time,Entry-level,2,"Docker, AWS, Git, REST APIs, CI/CD, FastAPI","Java, TypeScript, Microservices",73000,100000,USD,"Role Overview:
+Architect, develop, and maintain scalable web applications and microservices. Write clean, test-driven code and collaborate across agile sprints to deliver responsive, user-centric features.
+
+Key Responsibilities:
+- Build robust solutions using Docker, AWS, Git.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Software Engineering.
+- Proficiency in Docker, AWS, Git, REST APIs, CI/CD, FastAPI.
+- Bonus experience in Java, TypeScript, Microservices.",2026-09-05
+JOB_0120,Cybersecurity Analyst,Microsoft,Cybersecurity,"Austin, TX",Remote,Mid-level,3,"Identity & Access Management (IAM), OWASP, Cryptography, Penetration Testing","Firewalls, SIEM, Incident Response",111000,147000,USD,"Role Overview:
+Monitor security event logs, detect intrusions, and conduct swift incident response protocols. Perform vulnerability scans and security posture assessments across enterprise infrastructure.
+
+Key Responsibilities:
+- Build robust solutions using Identity & Access Management (IAM), OWASP, Cryptography.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 3+ years of hands-on experience in Cybersecurity.
+- Proficiency in Identity & Access Management (IAM), OWASP, Cryptography, Penetration Testing.
+- Bonus experience in Firewalls, SIEM, Incident Response.",2026-08-07
+JOB_0121,Software Engineer II,Spotify,Software Engineering,"Seattle, WA",Hybrid,Mid-level,4,"Redis, Spring Boot, Python, FastAPI, HTML5, TypeScript","JavaScript, Docker",114000,139000,USD,"Role Overview:
+Architect, develop, and maintain scalable web applications and microservices. Write clean, test-driven code and collaborate across agile sprints to deliver responsive, user-centric features.
+
+Key Responsibilities:
+- Build robust solutions using Redis, Spring Boot, Python.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 4+ years of hands-on experience in Software Engineering.
+- Proficiency in Redis, Spring Boot, Python, FastAPI, HTML5, TypeScript.
+- Bonus experience in JavaScript, Docker.",2026-09-04
+JOB_0122,Generative AI / LLM Engineer,Microsoft,AI & Machine Learning,Remote - US,Full-time,Entry-level,0,"REST APIs, OpenCV, SQL, FastAPI, AWS SageMaker, Mathematics","BERT, TensorFlow, Pandas, LangChain",87000,107000,USD,"Role Overview:
+Develop predictive models and natural language processing solutions to power intelligent enterprise products. Extract insights from complex multimodal datasets and conduct statistical hypothesis testing.
+
+Key Responsibilities:
+- Build robust solutions using REST APIs, OpenCV, SQL.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 0+ years of hands-on experience in AI & Machine Learning.
+- Proficiency in REST APIs, OpenCV, SQL, FastAPI, AWS SageMaker, Mathematics.
+- Bonus experience in BERT, TensorFlow, Pandas, LangChain.",2026-08-03
+JOB_0123,Information Security Specialist,Razorpay,Cybersecurity,Remote - Global,Remote,Senior-level,7,"Cloud Security, OWASP, Python, Identity & Access Management (IAM), Incident Response","SIEM, Vulnerability Assessment, Cryptography, Wireshark",161000,201000,USD,"Role Overview:
+Design and enforce Zero Trust cloud security policies, Identity and Access Management (IAM), and compliance frameworks (SOC2, ISO 27001).
+
+Key Responsibilities:
+- Build robust solutions using Cloud Security, OWASP, Python.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 7+ years of hands-on experience in Cybersecurity.
+- Proficiency in Cloud Security, OWASP, Python, Identity & Access Management (IAM), Incident Response.
+- Bonus experience in SIEM, Vulnerability Assessment, Cryptography, Wireshark.",2026-08-26
+JOB_0124,Machine Learning Engineer,InMobi,AI & Machine Learning,"Berlin, Germany",Full-time,Mid-level,2,"TensorFlow, Scikit-Learn, Vector Databases, PyTorch","AWS SageMaker, REST APIs",127000,154000,USD,"Role Overview:
+Lead the exploration, development, and fine-tuning of deep learning models and large language models (LLMs). Benchmark model accuracy, build data preparation pipelines, and deploy inference microservices.
+
+Key Responsibilities:
+- Build robust solutions using TensorFlow, Scikit-Learn, Vector Databases.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in AI & Machine Learning.
+- Proficiency in TensorFlow, Scikit-Learn, Vector Databases, PyTorch.
+- Bonus experience in AWS SageMaker, REST APIs.",2026-07-23
+JOB_0125,Information Security Specialist,Swiggy,Cybersecurity,"Bangalore, India",Remote,Mid-level,4,"Vulnerability Assessment, Linux, Docker, Incident Response","Firewalls, Identity & Access Management (IAM), SIEM, Splunk",125000,181000,USD,"Role Overview:
+Design and enforce Zero Trust cloud security policies, Identity and Access Management (IAM), and compliance frameworks (SOC2, ISO 27001).
+
+Key Responsibilities:
+- Build robust solutions using Vulnerability Assessment, Linux, Docker.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 4+ years of hands-on experience in Cybersecurity.
+- Proficiency in Vulnerability Assessment, Linux, Docker, Incident Response.
+- Bonus experience in Firewalls, Identity & Access Management (IAM), SIEM, Splunk.",2026-07-23
+JOB_0126,Big Data Engineer,Stripe,Data Engineering,"Bangalore, India",Remote,Mid-level,5,"SQL, AWS, Hadoop, Docker, Kafka, BigQuery","dbt, ETL Pipelines, Databricks",115000,149000,USD,"Role Overview:
+Transform raw business data into clean, curated dimensional data models using dbt, Airflow, and cloud data warehouses like Snowflake and BigQuery.
+
+Key Responsibilities:
+- Build robust solutions using SQL, AWS, Hadoop.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in Data Engineering.
+- Proficiency in SQL, AWS, Hadoop, Docker, Kafka, BigQuery.
+- Bonus experience in dbt, ETL Pipelines, Databricks.",2026-08-08
+JOB_0127,Python Developer,Databricks,Software Engineering,"Toronto, Canada",Remote,Senior-level,5,"Docker, Git, Microservices, Node.js, Redis, Java","Spring Boot, FastAPI, PostgreSQL",172000,246000,USD,"Role Overview:
+Build robust backend systems and RESTful/GraphQL APIs handling high concurrency. Ensure low latency, database query optimization, and secure user authentication workflows.
+
+Key Responsibilities:
+- Build robust solutions using Docker, Git, Microservices.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in Software Engineering.
+- Proficiency in Docker, Git, Microservices, Node.js, Redis, Java.
+- Bonus experience in Spring Boot, FastAPI, PostgreSQL.",2026-07-14
+JOB_0128,Application Security Engineer,Freshworks,Cybersecurity,Remote - Global,Remote,Mid-level,2,"Incident Response, Docker, Vulnerability Assessment, Cloud Security","Firewalls, OWASP",113000,142000,USD,"Role Overview:
+Conduct application security reviews, threat modeling, and ethical hacking/penetration testing to identify security flaws before releases go to production.
+
+Key Responsibilities:
+- Build robust solutions using Incident Response, Docker, Vulnerability Assessment.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Cybersecurity.
+- Proficiency in Incident Response, Docker, Vulnerability Assessment, Cloud Security.
+- Bonus experience in Firewalls, OWASP.",2026-07-28
+JOB_0129,Data Scientist,CyberShield Solutions,AI & Machine Learning,Remote - Global,Remote,Senior-level,8,"Vector Databases, NLP, Docker, FastAPI","Kubernetes, C++, LangChain, Hugging Face",187000,249000,USD,"Role Overview:
+Lead the exploration, development, and fine-tuning of deep learning models and large language models (LLMs). Benchmark model accuracy, build data preparation pipelines, and deploy inference microservices.
+
+Key Responsibilities:
+- Build robust solutions using Vector Databases, NLP, Docker.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 8+ years of hands-on experience in AI & Machine Learning.
+- Proficiency in Vector Databases, NLP, Docker, FastAPI.
+- Bonus experience in Kubernetes, C++, LangChain, Hugging Face.",2026-07-28
+JOB_0130,Cloud Infrastructure Architect,Adobe,Cloud & DevOps,"Seattle, WA",Full-time,Entry-level,2,"Linux, Prometheus, Ansible, Python, Kubernetes","Jenkins, Networking, AWS",81000,98000,USD,"Role Overview:
+Partner with engineering teams to improve release velocity, enforce container security, and implement modern GitOps deployment workflows.
+
+Key Responsibilities:
+- Build robust solutions using Linux, Prometheus, Ansible.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Cloud & DevOps.
+- Proficiency in Linux, Prometheus, Ansible, Python, Kubernetes.
+- Bonus experience in Jenkins, Networking, AWS.",2026-08-15
+JOB_0131,Application Security Engineer,Spotify,Cybersecurity,Remote - US,Remote,Entry-level,0,"Identity & Access Management (IAM), SIEM, Cryptography, OWASP, Firewalls","Linux, Splunk, Incident Response, Vulnerability Assessment",76000,101000,USD,"Role Overview:
+Monitor security event logs, detect intrusions, and conduct swift incident response protocols. Perform vulnerability scans and security posture assessments across enterprise infrastructure.
+
+Key Responsibilities:
+- Build robust solutions using Identity & Access Management (IAM), SIEM, Cryptography.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 0+ years of hands-on experience in Cybersecurity.
+- Proficiency in Identity & Access Management (IAM), SIEM, Cryptography, OWASP, Firewalls.
+- Bonus experience in Linux, Splunk, Incident Response, Vulnerability Assessment.",2026-08-24
+JOB_0132,Senior QA Specialist,Netflix,Quality Assurance,"Pune, India",Full-time,Entry-level,2,"Cypress, SQL, Docker, PyTest, Git, Selenium","CI/CD, Postman",60000,81000,USD,"Role Overview:
+Design, implement, and maintain automated end-to-end and API testing suites. Integrate test automation into CI/CD pipelines to guarantee bug-free releases.
+
+Key Responsibilities:
+- Build robust solutions using Cypress, SQL, Docker.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Quality Assurance.
+- Proficiency in Cypress, SQL, Docker, PyTest, Git, Selenium.
+- Bonus experience in CI/CD, Postman.",2026-08-23
+JOB_0133,Full Stack Developer,Uber,Software Engineering,"Austin, TX",Full-time,Mid-level,5,"Python, Kafka, Git, AWS, Docker, CI/CD","CSS3, Microservices, Spring Boot",118000,150000,USD,"Role Overview:
+Create elegant, intuitive, and accessible frontend interfaces using modern UI frameworks. Integrate with backend APIs and optimize web vital performance metrics.
+
+Key Responsibilities:
+- Build robust solutions using Python, Kafka, Git.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in Software Engineering.
+- Proficiency in Python, Kafka, Git, AWS, Docker, CI/CD.
+- Bonus experience in CSS3, Microservices, Spring Boot.",2026-08-30
+JOB_0134,Product Lead,Spotify,Product & Design,"Pune, India",Hybrid,Lead / Principal,12,"Agile, A/B Testing, SQL, Scrum","Wireframing, Jira",235000,287000,USD,"Role Overview:
+Create intuitive wireframes, interactive prototypes, and design systems in Figma. Lead user testing sessions and translate user feedback into delightful UI/UX experiences.
+
+Key Responsibilities:
+- Build robust solutions using Agile, A/B Testing, SQL.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 12+ years of hands-on experience in Product & Design.
+- Proficiency in Agile, A/B Testing, SQL, Scrum.
+- Bonus experience in Wireframing, Jira.",2026-08-07
+JOB_0135,Information Security Specialist,Zomato,Cybersecurity,Remote - Global,Hybrid,Senior-level,5,"Incident Response, Network Security, Penetration Testing, Python, Cloud Security, Firewalls","OWASP, Cryptography, Identity & Access Management (IAM), Linux",158000,196000,USD,"Role Overview:
+Conduct application security reviews, threat modeling, and ethical hacking/penetration testing to identify security flaws before releases go to production.
+
+Key Responsibilities:
+- Build robust solutions using Incident Response, Network Security, Penetration Testing.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in Cybersecurity.
+- Proficiency in Incident Response, Network Security, Penetration Testing, Python, Cloud Security, Firewalls.
+- Bonus experience in OWASP, Cryptography, Identity & Access Management (IAM), Linux.",2026-09-01
+JOB_0136,Data Warehouse Architect,InMobi,Data Engineering,"San Francisco, CA",Hybrid,Senior-level,5,"Git, BigQuery, Python, SQL","Hadoop, Snowflake",186000,249000,USD,"Role Overview:
+Design, construct, and monitor automated ETL/ELT pipelines processing terabytes of data daily. Maintain data warehouse schemas and guarantee high data quality for analytics.
+
+Key Responsibilities:
+- Build robust solutions using Git, BigQuery, Python.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in Data Engineering.
+- Proficiency in Git, BigQuery, Python, SQL.
+- Bonus experience in Hadoop, Snowflake.",2026-07-20
+JOB_0137,Senior QA Specialist,Google,Quality Assurance,Remote - Global,Remote,Senior-level,8,"JavaScript, JMeter, Python, Docker","Postman, Git, Test Automation",142000,197000,USD,"Role Overview:
+Design, implement, and maintain automated end-to-end and API testing suites. Integrate test automation into CI/CD pipelines to guarantee bug-free releases.
+
+Key Responsibilities:
+- Build robust solutions using JavaScript, JMeter, Python.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 8+ years of hands-on experience in Quality Assurance.
+- Proficiency in JavaScript, JMeter, Python, Docker.
+- Bonus experience in Postman, Git, Test Automation.",2026-08-28
+JOB_0138,Product Lead,Amazon,Product & Design,"Austin, TX",Hybrid,Entry-level,1,"Wireframing, A/B Testing, UI Design, Design Systems","Jira, Prototyping",75000,96000,USD,"Role Overview:
+Analyze user engagement metrics, conduct A/B tests, and drive data-informed product enhancements to maximize customer satisfaction and business growth.
+
+Key Responsibilities:
+- Build robust solutions using Wireframing, A/B Testing, UI Design.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 1+ years of hands-on experience in Product & Design.
+- Proficiency in Wireframing, A/B Testing, UI Design, Design Systems.
+- Bonus experience in Jira, Prototyping.",2026-07-26
+JOB_0139,Performance Test Engineer,Coinbase,Quality Assurance,Remote - Global,Hybrid,Mid-level,5,"Agile, Cypress, PyTest, JMeter, Java","Python, Docker",95000,118000,USD,"Role Overview:
+Develop comprehensive test strategies, test plans, and automation frameworks to ensure maximum test coverage across web and mobile platforms.
+
+Key Responsibilities:
+- Build robust solutions using Agile, Cypress, PyTest.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in Quality Assurance.
+- Proficiency in Agile, Cypress, PyTest, JMeter, Java.
+- Bonus experience in Python, Docker.",2026-08-28
+JOB_0140,Associate Product Manager,Razorpay,Product & Design,"New York, NY",Hybrid,Mid-level,2,"Data Analytics, Wireframing, UI Design, Scrum","Figma, User Research, Roadmapping",107000,140000,USD,"Role Overview:
+Analyze user engagement metrics, conduct A/B tests, and drive data-informed product enhancements to maximize customer satisfaction and business growth.
+
+Key Responsibilities:
+- Build robust solutions using Data Analytics, Wireframing, UI Design.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Product & Design.
+- Proficiency in Data Analytics, Wireframing, UI Design, Scrum.
+- Bonus experience in Figma, User Research, Roadmapping.",2026-08-10
+JOB_0141,Data Engineer,Google,Data Engineering,"Hyderabad, India",Hybrid,Mid-level,4,"Databricks, Data Modeling, Kafka, ETL Pipelines, SQL","AWS, BigQuery",129000,186000,USD,"Role Overview:
+Transform raw business data into clean, curated dimensional data models using dbt, Airflow, and cloud data warehouses like Snowflake and BigQuery.
+
+Key Responsibilities:
+- Build robust solutions using Databricks, Data Modeling, Kafka.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 4+ years of hands-on experience in Data Engineering.
+- Proficiency in Databricks, Data Modeling, Kafka, ETL Pipelines, SQL.
+- Bonus experience in AWS, BigQuery.",2026-08-11
+JOB_0142,Mobile App Developer (Flutter/React Native),Netflix,Software Engineering,"Pune, India",Hybrid,Mid-level,5,"Django, Docker, Spring Boot, CI/CD","Go, REST APIs",122000,157000,USD,"Role Overview:
+Architect, develop, and maintain scalable web applications and microservices. Write clean, test-driven code and collaborate across agile sprints to deliver responsive, user-centric features.
+
+Key Responsibilities:
+- Build robust solutions using Django, Docker, Spring Boot.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in Software Engineering.
+- Proficiency in Django, Docker, Spring Boot, CI/CD.
+- Bonus experience in Go, REST APIs.",2026-08-24
+JOB_0143,Senior Product Designer,Intel,Product & Design,"London, UK",Remote,Mid-level,3,"Prototyping, Wireframing, A/B Testing, Usability Testing, Design Systems","Data Analytics, Roadmapping",111000,156000,USD,"Role Overview:
+Analyze user engagement metrics, conduct A/B tests, and drive data-informed product enhancements to maximize customer satisfaction and business growth.
+
+Key Responsibilities:
+- Build robust solutions using Prototyping, Wireframing, A/B Testing.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 3+ years of hands-on experience in Product & Design.
+- Proficiency in Prototyping, Wireframing, A/B Testing, Usability Testing, Design Systems.
+- Bonus experience in Data Analytics, Roadmapping.",2026-08-16
+JOB_0144,Java Software Engineer,Snowflake,Software Engineering,"London, UK",Remote,Mid-level,3,"Go, CI/CD, AWS, Tailwind CSS, REST APIs","HTML5, Java, PostgreSQL",115000,161000,USD,"Role Overview:
+Build robust backend systems and RESTful/GraphQL APIs handling high concurrency. Ensure low latency, database query optimization, and secure user authentication workflows.
+
+Key Responsibilities:
+- Build robust solutions using Go, CI/CD, AWS.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 3+ years of hands-on experience in Software Engineering.
+- Proficiency in Go, CI/CD, AWS, Tailwind CSS, REST APIs.
+- Bonus experience in HTML5, Java, PostgreSQL.",2026-08-01
+JOB_0145,Data Scientist,Cisco,AI & Machine Learning,"Austin, TX",Remote,Senior-level,5,"NLP, Docker, AWS SageMaker, Hugging Face, TensorFlow, OpenCV","Spark, Pandas, REST APIs",183000,250000,USD,"Role Overview:
+Develop predictive models and natural language processing solutions to power intelligent enterprise products. Extract insights from complex multimodal datasets and conduct statistical hypothesis testing.
+
+Key Responsibilities:
+- Build robust solutions using NLP, Docker, AWS SageMaker.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in AI & Machine Learning.
+- Proficiency in NLP, Docker, AWS SageMaker, Hugging Face, TensorFlow, OpenCV.
+- Bonus experience in Spark, Pandas, REST APIs.",2026-08-05
+JOB_0146,Performance Test Engineer,Amazon,Quality Assurance,"Seattle, WA",Full-time,Mid-level,5,"CI/CD, PyTest, Agile, Test Automation, JMeter, Git","Cypress, Docker",106000,145000,USD,"Role Overview:
+Conduct performance, load, and stress testing using JMeter to identify bottlenecks in microservices. Partner with developers to resolve defects early in the SDLC.
+
+Key Responsibilities:
+- Build robust solutions using CI/CD, PyTest, Agile.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in Quality Assurance.
+- Proficiency in CI/CD, PyTest, Agile, Test Automation, JMeter, Git.
+- Bonus experience in Cypress, Docker.",2026-07-19
+JOB_0147,User Researcher,Microsoft,Product & Design,"London, UK",Full-time,Lead / Principal,10,"Product Strategy, Figma, Scrum, Agile, SQL","Roadmapping, A/B Testing",227000,305000,USD,"Role Overview:
+Create intuitive wireframes, interactive prototypes, and design systems in Figma. Lead user testing sessions and translate user feedback into delightful UI/UX experiences.
+
+Key Responsibilities:
+- Build robust solutions using Product Strategy, Figma, Scrum.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 10+ years of hands-on experience in Product & Design.
+- Proficiency in Product Strategy, Figma, Scrum, Agile, SQL.
+- Bonus experience in Roadmapping, A/B Testing.",2026-08-01
+JOB_0148,Analytics Engineer,Swiggy,Data Engineering,"Berlin, Germany",Remote,Mid-level,2,"Databricks, Data Modeling, Docker, SQL, Git","AWS, Apache Spark",119000,153000,USD,"Role Overview:
+Design, construct, and monitor automated ETL/ELT pipelines processing terabytes of data daily. Maintain data warehouse schemas and guarantee high data quality for analytics.
+
+Key Responsibilities:
+- Build robust solutions using Databricks, Data Modeling, Docker.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Data Engineering.
+- Proficiency in Databricks, Data Modeling, Docker, SQL, Git.
+- Bonus experience in AWS, Apache Spark.",2026-08-11
+JOB_0149,Big Data Engineer,Coinbase,Data Engineering,"Hyderabad, India",Full-time,Senior-level,8,"Databricks, SQL, ETL Pipelines, AWS, Git","Python, dbt",179000,245000,USD,"Role Overview:
+Design, construct, and monitor automated ETL/ELT pipelines processing terabytes of data daily. Maintain data warehouse schemas and guarantee high data quality for analytics.
+
+Key Responsibilities:
+- Build robust solutions using Databricks, SQL, ETL Pipelines.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 8+ years of hands-on experience in Data Engineering.
+- Proficiency in Databricks, SQL, ETL Pipelines, AWS, Git.
+- Bonus experience in Python, dbt.",2026-08-25
+JOB_0150,Software Engineer II,Netflix,Software Engineering,"Austin, TX",Remote,Mid-level,5,"Redis, Tailwind CSS, Django, AWS, CI/CD","Docker, Kafka",109000,148000,USD,"Role Overview:
+Architect, develop, and maintain scalable web applications and microservices. Write clean, test-driven code and collaborate across agile sprints to deliver responsive, user-centric features.
+
+Key Responsibilities:
+- Build robust solutions using Redis, Tailwind CSS, Django.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in Software Engineering.
+- Proficiency in Redis, Tailwind CSS, Django, AWS, CI/CD.
+- Bonus experience in Docker, Kafka.",2026-08-06
+JOB_0151,Cloud Security Engineer,Salesforce,Cybersecurity,"Bangalore, India",Remote,Entry-level,2,"Penetration Testing, Incident Response, OWASP, Wireshark","Linux, Firewalls, SIEM, Cryptography",70000,96000,USD,"Role Overview:
+Conduct application security reviews, threat modeling, and ethical hacking/penetration testing to identify security flaws before releases go to production.
+
+Key Responsibilities:
+- Build robust solutions using Penetration Testing, Incident Response, OWASP.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Cybersecurity.
+- Proficiency in Penetration Testing, Incident Response, OWASP, Wireshark.
+- Bonus experience in Linux, Firewalls, SIEM, Cryptography.",2026-08-11
+JOB_0152,UI/UX Designer,Intel,Product & Design,"New York, NY",Full-time,Mid-level,4,"A/B Testing, User Research, Roadmapping, Jira, Scrum","Usability Testing, Figma, Design Systems",109000,137000,USD,"Role Overview:
+Define product roadmaps, prioritize feature backlogs, and work closely with engineering, design, and business stakeholders to bring innovative digital products to market.
+
+Key Responsibilities:
+- Build robust solutions using A/B Testing, User Research, Roadmapping.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 4+ years of hands-on experience in Product & Design.
+- Proficiency in A/B Testing, User Research, Roadmapping, Jira, Scrum.
+- Bonus experience in Usability Testing, Figma, Design Systems.",2026-07-20
+JOB_0153,Cloud Security & Systems Engineer,Apple,Cloud & DevOps,"Austin, TX",Full-time,Mid-level,3,"Python, GCP, Shell Scripting, Helm, Networking, CI/CD","Azure, Terraform, Grafana",121000,159000,USD,"Role Overview:
+Automate cloud infrastructure provisioning using Infrastructure as Code (Terraform) and manage production Kubernetes clusters. Implement robust CI/CD pipelines to streamline deployments.
+
+Key Responsibilities:
+- Build robust solutions using Python, GCP, Shell Scripting.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 3+ years of hands-on experience in Cloud & DevOps.
+- Proficiency in Python, GCP, Shell Scripting, Helm, Networking, CI/CD.
+- Bonus experience in Azure, Terraform, Grafana.",2026-09-02
+JOB_0154,DevOps Engineer,Coinbase,Cloud & DevOps,"Pune, India",Remote,Senior-level,8,"Shell Scripting, Python, Bash, Git, GCP","Kubernetes, Jenkins, Docker, AWS",174000,221000,USD,"Role Overview:
+Partner with engineering teams to improve release velocity, enforce container security, and implement modern GitOps deployment workflows.
+
+Key Responsibilities:
+- Build robust solutions using Shell Scripting, Python, Bash.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 8+ years of hands-on experience in Cloud & DevOps.
+- Proficiency in Shell Scripting, Python, Bash, Git, GCP.
+- Bonus experience in Kubernetes, Jenkins, Docker, AWS.",2026-07-27
+JOB_0155,iOS Developer (Swift),Cisco,Software Engineering,"Toronto, Canada",Full-time,Mid-level,2,"Spring Boot, Git, MongoDB, CI/CD, JavaScript, GraphQL","Next.js, FastAPI",126000,154000,USD,"Role Overview:
+Create elegant, intuitive, and accessible frontend interfaces using modern UI frameworks. Integrate with backend APIs and optimize web vital performance metrics.
+
+Key Responsibilities:
+- Build robust solutions using Spring Boot, Git, MongoDB.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Software Engineering.
+- Proficiency in Spring Boot, Git, MongoDB, CI/CD, JavaScript, GraphQL.
+- Bonus experience in Next.js, FastAPI.",2026-08-26
+JOB_0156,Java Software Engineer,NextGen AI Labs,Software Engineering,"Bangalore, India",Full-time,Mid-level,2,"Kafka, Java, FastAPI, HTML5, MongoDB","CSS3, Docker",111000,137000,USD,"Role Overview:
+Architect, develop, and maintain scalable web applications and microservices. Write clean, test-driven code and collaborate across agile sprints to deliver responsive, user-centric features.
+
+Key Responsibilities:
+- Build robust solutions using Kafka, Java, FastAPI.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Software Engineering.
+- Proficiency in Kafka, Java, FastAPI, HTML5, MongoDB.
+- Bonus experience in CSS3, Docker.",2026-08-30
+JOB_0157,Full Stack Developer,Cisco,Software Engineering,"San Francisco, CA",Hybrid,Mid-level,3,"Go, Kafka, HTML5, Spring Boot, Microservices","React, Node.js, Docker, JavaScript",126000,179000,USD,"Role Overview:
+Architect, develop, and maintain scalable web applications and microservices. Write clean, test-driven code and collaborate across agile sprints to deliver responsive, user-centric features.
+
+Key Responsibilities:
+- Build robust solutions using Go, Kafka, HTML5.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 3+ years of hands-on experience in Software Engineering.
+- Proficiency in Go, Kafka, HTML5, Spring Boot, Microservices.
+- Bonus experience in React, Node.js, Docker, JavaScript.",2026-08-22
+JOB_0158,Software Development Engineer in Test (SDET),Airbnb,Quality Assurance,"Pune, India",Hybrid,Senior-level,8,"Test Automation, Git, Postman, SQL, REST APIs","Cypress, Docker",144000,200000,USD,"Role Overview:
+Develop comprehensive test strategies, test plans, and automation frameworks to ensure maximum test coverage across web and mobile platforms.
+
+Key Responsibilities:
+- Build robust solutions using Test Automation, Git, Postman.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 8+ years of hands-on experience in Quality Assurance.
+- Proficiency in Test Automation, Git, Postman, SQL, REST APIs.
+- Bonus experience in Cypress, Docker.",2026-09-03
+JOB_0159,Platform Engineer,FinTech Innovations,Cloud & DevOps,"Seattle, WA",Hybrid,Mid-level,2,"Prometheus, Terraform, ArgoCD, Grafana, Linux, Shell Scripting","Python, AWS, CI/CD",120000,169000,USD,"Role Overview:
+Ensure high availability, uptime, and incident response for globally distributed cloud platforms. Monitor system telemetry with Prometheus/Grafana and optimize cloud cost governance.
+
+Key Responsibilities:
+- Build robust solutions using Prometheus, Terraform, ArgoCD.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 2+ years of hands-on experience in Cloud & DevOps.
+- Proficiency in Prometheus, Terraform, ArgoCD, Grafana, Linux, Shell Scripting.
+- Bonus experience in Python, AWS, CI/CD.",2026-08-13
+JOB_0160,Information Security Specialist,Cisco,Cybersecurity,"Seattle, WA",Hybrid,Senior-level,5,"Firewalls, Incident Response, Cryptography, Network Security","Penetration Testing, Wireshark",169000,203000,USD,"Role Overview:
+Conduct application security reviews, threat modeling, and ethical hacking/penetration testing to identify security flaws before releases go to production.
+
+Key Responsibilities:
+- Build robust solutions using Firewalls, Incident Response, Cryptography.
+- Collaborate with multidisciplinary engineers, researchers, and stakeholders.
+- Ensure system resilience, automated testing, and comprehensive documentation.
+
+Required Qualifications:
+- 5+ years of hands-on experience in Cybersecurity.
+- Proficiency in Firewalls, Incident Response, Cryptography, Network Security.
+- Bonus experience in Penetration Testing, Wireshark.",2026-07-21

@@ -1,0 +1,74 @@
+[
+  {
+    "candidate_id": "CAND_001",
+    "name": "Aarav Sharma",
+    "target_role": "Machine Learning Engineer",
+    "experience_years": 2,
+    "skills": [
+      "Python",
+      "PyTorch",
+      "Scikit-Learn",
+      "SQL",
+      "Pandas",
+      "Docker",
+      "Git"
+    ],
+    "preferred_job_type": "Remote",
+    "preferred_location": "Bangalore, India",
+    "resume_summary": "Junior Machine Learning Engineer with 2 years of experience building predictive models, NLP pipelines, and data transformations. Experienced in Python, PyTorch, Scikit-Learn, and SQL."
+  },
+  {
+    "candidate_id": "CAND_002",
+    "name": "Priya Patel",
+    "target_role": "Full Stack Developer",
+    "experience_years": 4,
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Node.js",
+      "PostgreSQL",
+      "Docker",
+      "REST APIs",
+      "Git"
+    ],
+    "preferred_job_type": "Hybrid",
+    "preferred_location": "San Francisco, CA",
+    "resume_summary": "Full Stack Engineer with 4 years building scalable web applications. Proficient in React, TypeScript, Node.js, and PostgreSQL with a strong passion for clean architecture."
+  },
+  {
+    "candidate_id": "CAND_003",
+    "name": "Rohan Verma",
+    "target_role": "DevOps Engineer",
+    "experience_years": 5,
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "Terraform",
+      "AWS",
+      "CI/CD",
+      "Linux",
+      "GitHub Actions",
+      "Prometheus"
+    ],
+    "preferred_job_type": "Full-time",
+    "preferred_location": "Seattle, WA",
+    "resume_summary": "Senior DevOps Engineer with 5 years managing cloud deployments, Terraform infrastructure, and high-availability Kubernetes clusters on AWS."
+  },
+  {
+    "candidate_id": "CAND_004",
+    "name": "Ananya Iyer",
+    "target_role": "Data Engineer",
+    "experience_years": 1,
+    "skills": [
+      "Python",
+      "SQL",
+      "PostgreSQL",
+      "Apache Spark",
+      "Git"
+    ],
+    "preferred_job_type": "Remote",
+    "preferred_location": "Remote - Global",
+    "resume_summary": "Aspiring Data Engineer with 1 year hands-on experience developing ETL pipelines, writing optimized SQL queries, and processing datasets using Python and Apache Spark."
+  }
+]
