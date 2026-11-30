@@ -1,16 +1,109 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 @layer base {
+  html,
   body {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     background-color: #FAFAFA;
     color: #111827;
+    transition: background-color 350ms cubic-bezier(0.16, 1, 0.3, 1),
+      color 350ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  html.dark,
+  html.dark body {
+    background-color: #0B0F17;
+    color: #F1F5F9;
   }
 
   .font-mono-num {
     font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
     font-variant-numeric: tabular-nums;
   }
+}
+
+.theme-transition,
+.theme-transition * {
+  transition-property: background-color, border-color, color, fill, stroke, box-shadow;
+  transition-duration: 300ms;
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Seamless dark-mode surface & input adaptation across workspace views */
+html.dark main .bg-white,
+html.dark .modal-surface {
+  background-color: #0F172A;
+}
+
+html.dark main .bg-gray-50,
+html.dark main .bg-gray-50\/70,
+html.dark main .bg-gray-50\/40,
+html.dark main .bg-gray-50\/30 {
+  background-color: #162032;
+}
+
+html.dark main .bg-gray-100 {
+  background-color: #1E293B;
+}
+
+html.dark main .border-gray-200,
+html.dark .modal-surface.border-gray-200 {
+  border-color: #1E293B;
+}
+
+html.dark main .border-gray-100,
+html.dark .modal-surface .divide-gray-100 > * + * {
+  border-color: #1E293B;
+}
+
+html.dark main .divide-gray-100 > * + * {
+  border-color: #1E293B;
+}
+
+html.dark main .text-gray-900,
+html.dark .modal-surface .text-gray-900 {
+  color: #F8FAFC;
+}
+
+html.dark main .text-gray-800 {
+  color: #E2E8F0;
+}
+
+html.dark main .text-gray-700 {
+  color: #CBD5E1;
+}
+
+html.dark main .text-gray-600,
+html.dark main .text-gray-500,
+html.dark .modal-surface .text-gray-500 {
+  color: #94A3B8;
+}
+
+html.dark main input,
+html.dark main select,
+html.dark main textarea {
+  background-color: #0B1120;
+  color: #F1F5F9;
+  border-color: #334155;
+}
+
+html.dark main .bg-emerald-50 {
+  background-color: rgba(6, 78, 59, 0.45);
+  border-color: rgba(16, 185, 129, 0.35);
+  color: #6EE7B7;
+}
+
+html.dark main .bg-rose-50 {
+  background-color: rgba(136, 19, 55, 0.45);
+  border-color: rgba(244, 63, 94, 0.35);
+  color: #FDA4AF;
+}
+
+html.dark main .bg-teal-50 {
+  background-color: rgba(19, 78, 74, 0.5);
+  border-color: rgba(20, 184, 166, 0.35);
+  color: #5EEAD4;
 }
 
 @keyframes fadeUp {
@@ -89,4 +182,8 @@
 .bg-dot-grid {
   background-image: radial-gradient(#CBD5E1 1px, transparent 1px);
   background-size: 24px 24px;
+}
+
+.dark .bg-dot-grid {
+  background-image: radial-gradient(#1E293B 1px, transparent 1px);
 }

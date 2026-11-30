@@ -17,6 +17,8 @@ import {
 } from 'lucide-react'
 import RadarChart from './components/RadarChart.jsx'
 import LandingPage from './components/LandingPage.jsx'
+import Logo from './components/Logo.jsx'
+import ThemeToggle from './components/ThemeToggle.jsx'
 
 const POPULAR_SKILLS = ['PyTorch', 'Kubernetes', 'AWS', 'React', 'FastAPI', 'Apache Spark']
 
@@ -35,10 +37,13 @@ const TARGET_ROLES = [
 ]
 
 function tierStyle(tier) {
-  if (tier === 'Top Match') return 'bg-emerald-50 text-emerald-800 border-emerald-200'
-  if (tier === 'Strong Match') return 'bg-sky-50 text-sky-800 border-sky-200'
-  if (tier === 'Moderate Match') return 'bg-amber-50 text-amber-800 border-amber-200'
-  return 'bg-rose-50 text-rose-800 border-rose-200'
+  if (tier === 'Top Match')
+    return 'bg-emerald-50 text-emerald-800 border-emerald-200 dark:bg-emerald-950/60 dark:text-emerald-300 dark:border-emerald-800'
+  if (tier === 'Strong Match')
+    return 'bg-sky-50 text-sky-800 border-sky-200 dark:bg-sky-950/60 dark:text-sky-300 dark:border-sky-800'
+  if (tier === 'Moderate Match')
+    return 'bg-amber-50 text-amber-800 border-amber-200 dark:bg-amber-950/60 dark:text-amber-300 dark:border-amber-800'
+  return 'bg-rose-50 text-rose-800 border-rose-200 dark:bg-rose-950/60 dark:text-rose-300 dark:border-rose-800'
 }
 
 function formatMoney(n) {
@@ -47,7 +52,17 @@ function formatMoney(n) {
 
 export default function App() {
   const [activeTab, setActiveTab] = useState('home')
+  const [isDark, setIsDark] = useState(() => {
+    const saved = localStorage.getItem('rolematch-theme')
+    if (saved) return saved === 'dark'
+    return window.matchMedia?.('(prefers-color-scheme: dark)').matches ?? false
+  })
   const [boot, setBoot] = useState(null)
+
+  useEffect(() => {
+    document.documentElement.classList.toggle('dark', isDark)
+    localStorage.setItem('rolematch-theme', isDark ? 'dark' : 'light')
+  }, [isDark])
   const [loadingBoot, setLoadingBoot] = useState(true)
   const [showModelModal, setShowModelModal] = useState(false)
 
@@ -352,8 +367,10 @@ export default function App() {
 
   if (loadingBoot) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-[#FAFAFA]">
-        <div className="text-sm text-gray-500 font-medium">Loading RoleMatch engine...</div>
+      <div className="min-h-screen flex items-center justify-center bg-[#FAFAFA] dark:bg-[#0B0F17]">
+        <div className="text-sm text-gray-500 dark:text-slate-400 font-medium">
+          Loading RoleMatch engine...
+        </div>
       </div>
     )
   }
@@ -362,24 +379,22 @@ export default function App() {
   const summary = boot?.summary || {}
 
   return (
-    <div className="min-h-screen bg-[#FAFAFA] text-[#111827]">
+    <div className="min-h-screen bg-[#FAFAFA] dark:bg-[#0B0F17] text-[#111827] dark:text-slate-100 theme-transition">
       {/* Top Navigation */}
-      <header className="sticky top-0 z-30 bg-white/90 backdrop-blur border-b border-gray-200">
+      <header className="sticky top-0 z-30 bg-white/90 dark:bg-slate-900/85 backdrop-blur border-b border-gray-200 dark:border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 h-15 flex items-center justify-between gap-4">
           <button
             onClick={() => setActiveTab('home')}
             className="flex items-center gap-2.5 text-left cursor-pointer group"
           >
-            <div className="w-7 h-7 rounded-lg bg-[#111827] group-hover:bg-[#0F766E] transition-colors text-white flex items-center justify-center font-mono-num text-xs font-semibold">
-              RM
-            </div>
-            <span className="font-semibold tracking-tight text-gray-900">RoleMatch</span>
-            <span className="hidden md:inline-block text-xs text-gray-400 pl-2 border-l border-gray-200">
+            <Logo className="w-8 h-8 transition-transform duration-200 group-hover:scale-105" />
+            <span className="font-semibold tracking-tight text-gray-900 dark:text-white">RoleMatch</span>
+            <span className="hidden md:inline-block text-xs text-gray-400 dark:text-slate-500 pl-2 border-l border-gray-200 dark:border-slate-800">
               Resume Screening &amp; Recommendation
             </span>
           </button>
 
-          <nav className="flex items-center gap-1 bg-gray-100 p-1 rounded-lg">
+          <nav className="flex items-center gap-1 bg-gray-100 dark:bg-slate-800/80 p-1 rounded-lg">
             {[
               { id: 'home', label: 'Home' },
               { id: 'match', label: 'Match' },
@@ -396,13 +411,13 @@ export default function App() {
                 onClick={() => setActiveTab(tab.id)}
                 className={`px-3.5 py-1.5 rounded-md text-sm font-medium transition-colors flex items-center gap-1.5 cursor-pointer ${
                   activeTab === tab.id
-                    ? 'bg-white text-gray-900 shadow-xs'
-                    : 'text-gray-600 hover:text-gray-900'
+                    ? 'bg-white dark:bg-slate-900 text-gray-900 dark:text-white shadow-xs'
+                    : 'text-gray-600 dark:text-slate-400 hover:text-gray-900 dark:hover:text-white'
                 }`}
               >
                 <span>{tab.label}</span>
                 {tab.count > 0 && (
-                  <span className="font-mono-num text-[11px] bg-teal-50 text-teal-700 border border-teal-200 px-1.5 py-0.2 rounded-full">
+                  <span className="font-mono-num text-[11px] bg-teal-50 dark:bg-teal-950/70 text-teal-700 dark:text-teal-300 border border-teal-200 dark:border-teal-800 px-1.5 py-0.2 rounded-full">
                     {tab.count}
                   </span>
                 )}
@@ -410,14 +425,18 @@ export default function App() {
             ))}
           </nav>
 
-          <button
-            onClick={() => setShowModelModal(true)}
-            className="hidden sm:inline-flex items-center gap-2 text-xs font-medium text-gray-600 hover:text-gray-900 bg-gray-50 hover:bg-gray-100 border border-gray-200 rounded-full px-3 py-1.5 transition-colors cursor-pointer"
-          >
-            <span className="w-1.5 h-1.5 rounded-full bg-teal-600" />
-            <span>Trained Model</span>
-            <span className="font-mono-num text-gray-400">· {meta.num_jobs || summary.total_jobs} roles</span>
-          </button>
+          <div className="flex items-center gap-2.5">
+            <button
+              onClick={() => setShowModelModal(true)}
+              className="hidden sm:inline-flex items-center gap-2 text-xs font-medium text-gray-600 dark:text-slate-300 hover:text-gray-900 dark:hover:text-white bg-gray-50 dark:bg-slate-800 hover:bg-gray-100 dark:hover:bg-slate-700 border border-gray-200 dark:border-slate-700 rounded-full px-3 py-1.5 transition-colors cursor-pointer"
+            >
+              <span className="w-1.5 h-1.5 rounded-full bg-teal-600 dark:bg-teal-400" />
+              <span>Trained Model</span>
+              <span className="font-mono-num text-gray-400 dark:text-slate-500">· {meta.num_jobs || summary.total_jobs} roles</span>
+            </button>
+
+            <ThemeToggle isDark={isDark} onToggle={() => setIsDark((d) => !d)} />
+          </div>
         </div>
       </header>
 
@@ -1445,7 +1464,7 @@ export default function App() {
           onClick={() => setShowModelModal(false)}
         >
           <div
-            className="bg-white border border-gray-200 rounded-xl max-w-md w-full p-5 space-y-4 shadow-xl"
+            className="modal-surface bg-white border border-gray-200 rounded-xl max-w-md w-full p-5 space-y-4 shadow-xl"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between">

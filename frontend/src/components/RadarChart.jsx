@@ -34,7 +34,7 @@ export default function RadarChart({ data = [] }) {
               key={lvl}
               points={pts}
               fill="none"
-              stroke="#E5E7EB"
+              className="stroke-gray-200 dark:stroke-slate-700"
               strokeWidth="1"
             />
           )
@@ -50,7 +50,7 @@ export default function RadarChart({ data = [] }) {
               y1={center}
               x2={x}
               y2={y}
-              stroke="#E5E7EB"
+              className="stroke-gray-200 dark:stroke-slate-700"
               strokeWidth="1"
             />
           )
@@ -59,8 +59,9 @@ export default function RadarChart({ data = [] }) {
         {/* Data polygon */}
         <polygon
           points={polygonPoints}
-          fill="rgba(15, 118, 110, 0.16)"
+          fill="rgba(20, 184, 166, 0.18)"
           stroke="#0F766E"
+          className="dark:stroke-teal-400"
           strokeWidth="2"
         />
 
@@ -73,8 +74,7 @@ export default function RadarChart({ data = [] }) {
               cx={x}
               cy={y}
               r="4"
-              fill="#0F766E"
-              stroke="#FFFFFF"
+              className="fill-teal-700 dark:fill-teal-400 stroke-white dark:stroke-slate-900"
               strokeWidth="1.5"
             />
           )
@@ -93,7 +93,7 @@ export default function RadarChart({ data = [] }) {
               y={y}
               textAnchor={anchor}
               dominantBaseline="middle"
-              className="fill-gray-600 text-[10.5px] font-medium"
+              className="fill-gray-600 dark:fill-slate-400 text-[10.5px] font-medium"
             >
               {d.Domain}
             </text>
